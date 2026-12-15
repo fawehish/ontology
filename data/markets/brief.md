@@ -1,4 +1,4 @@
-# Market data feed · generated 2026-12-15T22:45:23Z
+# Market data feed · generated 2026-12-15T22:50:39Z
 
 Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
@@ -56,26 +56,26 @@ Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_6Mo | Treasury par yield 6 Mo | 4.58 | 2026-12-15 | +0.0 bp | 1 | US Treasury |
 | ust_7Yr | Treasury par yield 7 Yr | 4.73 | 2026-12-15 | -3.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3632.584961 | 2026-12-14 | +3.487061 px (+0.1%) | 2 | Yahoo Finance 000001.SS |
-| yf_AUDUSD=X | AUD/USD | 0.644039 | 2026-12-15 | -0.008293 px (-1.27%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 44893.660156 | 2026-12-15 | -802.980469 px (-1.76%) | 2 | Yahoo Finance BTC-USD |
+| yf_AUDUSD=X | AUD/USD | 0.643956 | 2026-12-15 | -0.008376 px (-1.28%) | 2 | Yahoo Finance AUDUSD=X |
+| yf_BTC-USD | Bitcoin | 44939.21875 | 2026-12-15 | -757.421875 px (-1.66%) | 2 | Yahoo Finance BTC-USD |
 | yf_BZ=F | Brent futures | 81.900002 | 2026-12-15 | -2.879997 px (-3.4%) | 2 | Yahoo Finance BZ=F |
 | yf_CL=F | WTI futures | 76.120003 | 2026-12-15 | -1.399994 px (-1.81%) | 2 | Yahoo Finance CL=F |
-| yf_CNH=X | USD/CNH | 6.70462 | 2026-12-15 |  | 2 | Yahoo Finance CNH=X |
-| yf_DX-Y.NYB | DXY | 105.796997 | 2026-12-15 | -0.123001 px (-0.12%) | 2 | Yahoo Finance DX-Y.NYB |
-| yf_EURUSD=X | EUR/USD | 1.076542 | 2026-12-15 | -0.001951 px (-0.18%) | 2 | Yahoo Finance EURUSD=X |
-| yf_GBPUSD=X | GBP/USD | 1.284769 | 2026-12-15 | -0.006953 px (-0.54%) | 2 | Yahoo Finance GBPUSD=X |
+| yf_CNH=X | USD/CNH | 6.70447 | 2026-12-15 |  | 2 | Yahoo Finance CNH=X |
+| yf_DX-Y.NYB | DXY | 105.803001 | 2026-12-15 | -0.116997 px (-0.11%) | 2 | Yahoo Finance DX-Y.NYB |
+| yf_EURUSD=X | EUR/USD | 1.076658 | 2026-12-15 | -0.001835 px (-0.17%) | 2 | Yahoo Finance EURUSD=X |
+| yf_GBPUSD=X | GBP/USD | 1.284868 | 2026-12-15 | -0.006854 px (-0.53%) | 2 | Yahoo Finance GBPUSD=X |
 | yf_GC=F | Gold futures | 3724.899902 | 2026-12-15 | +35.299805 px (+0.96%) | 2 | Yahoo Finance GC=F |
 | yf_HG=F | Copper futures | 5.3125 | 2026-12-15 | +0.0775 px (+1.48%) | 2 | Yahoo Finance HG=F |
 | yf_INR=X | USD/INR | 91.980003 | 2026-12-15 | -0.400993 px (-0.43%) | 2 | Yahoo Finance INR=X |
 | yf_IVE | S&P 500 Value (IVE) | 223.809998 | 2026-12-15 | -4.440002 px (-1.95%) | 2 | Yahoo Finance IVE |
 | yf_IVW | S&P 500 Growth (IVW) | 118.949997 | 2026-12-15 | -1.530006 px (-1.27%) | 2 | Yahoo Finance IVW |
 | yf_IWM | IWM (small caps) | 256.570007 | 2026-12-15 | -4.350006 px (-1.67%) | 2 | Yahoo Finance IWM |
-| yf_JPY=X | USD/JPY | 161.755997 | 2026-12-15 | +0.345993 px (+0.21%) | 2 | Yahoo Finance JPY=X |
+| yf_JPY=X | USD/JPY | 161.761993 | 2026-12-15 | +0.35199 px (+0.22%) | 2 | Yahoo Finance JPY=X |
 | yf_KRE | KRE (regional banks) | 60.240002 | 2026-12-15 | -1.309998 px (-2.13%) | 2 | Yahoo Finance KRE |
-| yf_KRW=X | USD/KRW | 1340.160034 | 2026-12-15 | +16.840088 px (+1.27%) | 2 | Yahoo Finance KRW=X |
+| yf_KRW=X | USD/KRW | 1340.01001 | 2026-12-15 | +16.690063 px (+1.26%) | 2 | Yahoo Finance KRW=X |
 | yf_QQQ | QQQ | 626.530029 | 2026-12-15 | -5.269958 px (-0.83%) | 2 | Yahoo Finance QQQ |
 | yf_RSP | RSP (equal-weight S&P) | 207.440002 | 2026-12-15 | -2.789993 px (-1.33%) | 2 | Yahoo Finance RSP |
-| yf_SGD=X | USD/SGD | 1.29895 | 2026-12-15 | +0.00233 px (+0.18%) | 2 | Yahoo Finance SGD=X |
+| yf_SGD=X | USD/SGD | 1.29915 | 2026-12-15 | +0.00253 px (+0.2%) | 2 | Yahoo Finance SGD=X |
 | yf_SI=F | Silver futures | 42.955002 | 2026-12-15 | +1.225002 px (+2.94%) | 2 | Yahoo Finance SI=F |
 | yf_SMH | SMH (semis) | 409.579987 | 2026-12-15 | -5.300018 px (-1.28%) | 2 | Yahoo Finance SMH |
 | yf_SPY | SPY (cap-weight S&P) | 688.570007 | 2026-12-15 | -8.859985 px (-1.27%) | 2 | Yahoo Finance SPY |
