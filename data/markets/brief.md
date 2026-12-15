@@ -1,4 +1,4 @@
-# Market data feed · generated 2026-12-15T22:50:39Z
+# Market data feed · generated 2026-12-15T23:31:57Z
 
 Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
@@ -56,27 +56,27 @@ Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_6Mo | Treasury par yield 6 Mo | 4.58 | 2026-12-15 | +0.0 bp | 1 | US Treasury |
 | ust_7Yr | Treasury par yield 7 Yr | 4.73 | 2026-12-15 | -3.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3632.584961 | 2026-12-14 | +3.487061 px (+0.1%) | 2 | Yahoo Finance 000001.SS |
-| yf_AUDUSD=X | AUD/USD | 0.643956 | 2026-12-15 | -0.008376 px (-1.28%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 44939.21875 | 2026-12-15 | -757.421875 px (-1.66%) | 2 | Yahoo Finance BTC-USD |
-| yf_BZ=F | Brent futures | 81.900002 | 2026-12-15 | -2.879997 px (-3.4%) | 2 | Yahoo Finance BZ=F |
-| yf_CL=F | WTI futures | 76.120003 | 2026-12-15 | -1.399994 px (-1.81%) | 2 | Yahoo Finance CL=F |
-| yf_CNH=X | USD/CNH | 6.70447 | 2026-12-15 |  | 2 | Yahoo Finance CNH=X |
-| yf_DX-Y.NYB | DXY | 105.803001 | 2026-12-15 | -0.116997 px (-0.11%) | 2 | Yahoo Finance DX-Y.NYB |
+| yf_AUDUSD=X | AUD/USD | 0.643666 | 2026-12-15 | -0.008666 px (-1.33%) | 2 | Yahoo Finance AUDUSD=X |
+| yf_BTC-USD | Bitcoin | 44153.011719 | 2026-12-15 | -1543.628906 px (-3.38%) | 2 | Yahoo Finance BTC-USD |
+| yf_BZ=F | Brent futures | 81.919998 | 2026-12-15 | -2.860001 px (-3.37%) | 2 | Yahoo Finance BZ=F |
+| yf_CL=F | WTI futures | 76.040001 | 2026-12-15 | -1.479996 px (-1.91%) | 2 | Yahoo Finance CL=F |
+| yf_CNH=X | USD/CNH | 6.7045 | 2026-12-15 |  | 2 | Yahoo Finance CNH=X |
+| yf_DX-Y.NYB | DXY | 105.806999 | 2026-12-15 | -0.112999 px (-0.11%) | 2 | Yahoo Finance DX-Y.NYB |
 | yf_EURUSD=X | EUR/USD | 1.076658 | 2026-12-15 | -0.001835 px (-0.17%) | 2 | Yahoo Finance EURUSD=X |
-| yf_GBPUSD=X | GBP/USD | 1.284868 | 2026-12-15 | -0.006854 px (-0.53%) | 2 | Yahoo Finance GBPUSD=X |
-| yf_GC=F | Gold futures | 3724.899902 | 2026-12-15 | +35.299805 px (+0.96%) | 2 | Yahoo Finance GC=F |
-| yf_HG=F | Copper futures | 5.3125 | 2026-12-15 | +0.0775 px (+1.48%) | 2 | Yahoo Finance HG=F |
+| yf_GBPUSD=X | GBP/USD | 1.284505 | 2026-12-15 | -0.007218 px (-0.56%) | 2 | Yahoo Finance GBPUSD=X |
+| yf_GC=F | Gold futures | 3717.600098 | 2026-12-15 | +28.0 px (+0.76%) | 2 | Yahoo Finance GC=F |
+| yf_HG=F | Copper futures | 5.3085 | 2026-12-15 | +0.0735 px (+1.4%) | 2 | Yahoo Finance HG=F |
 | yf_INR=X | USD/INR | 91.980003 | 2026-12-15 | -0.400993 px (-0.43%) | 2 | Yahoo Finance INR=X |
 | yf_IVE | S&P 500 Value (IVE) | 223.809998 | 2026-12-15 | -4.440002 px (-1.95%) | 2 | Yahoo Finance IVE |
 | yf_IVW | S&P 500 Growth (IVW) | 118.949997 | 2026-12-15 | -1.530006 px (-1.27%) | 2 | Yahoo Finance IVW |
 | yf_IWM | IWM (small caps) | 256.570007 | 2026-12-15 | -4.350006 px (-1.67%) | 2 | Yahoo Finance IWM |
-| yf_JPY=X | USD/JPY | 161.761993 | 2026-12-15 | +0.35199 px (+0.22%) | 2 | Yahoo Finance JPY=X |
+| yf_JPY=X | USD/JPY | 161.753006 | 2026-12-15 | +0.343002 px (+0.21%) | 2 | Yahoo Finance JPY=X |
 | yf_KRE | KRE (regional banks) | 60.240002 | 2026-12-15 | -1.309998 px (-2.13%) | 2 | Yahoo Finance KRE |
-| yf_KRW=X | USD/KRW | 1340.01001 | 2026-12-15 | +16.690063 px (+1.26%) | 2 | Yahoo Finance KRW=X |
+| yf_KRW=X | USD/KRW | 1339.839966 | 2026-12-15 | +16.52002 px (+1.25%) | 2 | Yahoo Finance KRW=X |
 | yf_QQQ | QQQ | 626.530029 | 2026-12-15 | -5.269958 px (-0.83%) | 2 | Yahoo Finance QQQ |
 | yf_RSP | RSP (equal-weight S&P) | 207.440002 | 2026-12-15 | -2.789993 px (-1.33%) | 2 | Yahoo Finance RSP |
-| yf_SGD=X | USD/SGD | 1.29915 | 2026-12-15 | +0.00253 px (+0.2%) | 2 | Yahoo Finance SGD=X |
-| yf_SI=F | Silver futures | 42.955002 | 2026-12-15 | +1.225002 px (+2.94%) | 2 | Yahoo Finance SI=F |
+| yf_SGD=X | USD/SGD | 1.30009 | 2026-12-15 | +0.00347 px (+0.27%) | 2 | Yahoo Finance SGD=X |
+| yf_SI=F | Silver futures | 42.755001 | 2026-12-15 | +1.025002 px (+2.46%) | 2 | Yahoo Finance SI=F |
 | yf_SMH | SMH (semis) | 409.579987 | 2026-12-15 | -5.300018 px (-1.28%) | 2 | Yahoo Finance SMH |
 | yf_SPY | SPY (cap-weight S&P) | 688.570007 | 2026-12-15 | -8.859985 px (-1.27%) | 2 | Yahoo Finance SPY |
 | yf_TWD=X | USD/TWD | 33.103001 | 2026-12-15 | +0.058601 px (+0.18%) | 2 | Yahoo Finance TWD=X |
@@ -94,7 +94,7 @@ Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | yf_^DJI | Dow Jones | 47713.511719 | 2026-12-15 | -786.039062 px (-1.62%) | 2 | Yahoo Finance ^DJI |
 | yf_^FTSE | FTSE 100 | 10604.860352 | 2026-12-15 | -152.839844 px (-1.42%) | 2 | Yahoo Finance ^FTSE |
 | yf_^FVX | UST 5-yr yield (Cboe) | 4.673 | 2026-12-15 | -0.032 px (-0.68%) | 2 | Yahoo Finance ^FVX |
-| yf_^GDAXI | DAX | 25141.769531 | 2026-12-15 | -216.550781 px (-0.85%) | 2 | Yahoo Finance ^GDAXI |
+| yf_^GDAXI | DAX | 25358.320312 | 2026-12-14 | +42.720703 px (+0.17%) | 2 | Yahoo Finance ^GDAXI |
 | yf_^GSPC | S&P 500 | 6893.459961 | 2026-12-15 | -91.120117 px (-1.3%) | 2 | Yahoo Finance ^GSPC |
 | yf_^HSI | Hang Seng | 22332.369141 | 2026-12-14 | +104.958984 px (+0.47%) | 2 | Yahoo Finance ^HSI |
 | yf_^IRX | 13-week T-bill yield (Cboe) | 4.272 | 2026-12-15 | +0.009 px (+0.21%) | 2 | Yahoo Finance ^IRX |
@@ -103,7 +103,7 @@ Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | yf_^N225 | Nikkei 225 | 58683.558594 | 2026-12-14 | +1118.949219 px (+1.94%) | 2 | Yahoo Finance ^N225 |
 | yf_^RUT | Russell 2000 | 2585.551758 | 2026-12-15 | -35.02832 px (-1.34%) | 2 | Yahoo Finance ^RUT |
 | yf_^STI | STI | 4821.839844 | 2026-12-14 | +44.549805 px (+0.93%) | 2 | Yahoo Finance ^STI |
-| yf_^STOXX50E | Euro Stoxx 50 | 6008.299805 | 2026-12-15 | -66.850098 px (-1.1%) | 2 | Yahoo Finance ^STOXX50E |
+| yf_^STOXX50E | Euro Stoxx 50 | 6075.149902 | 2026-12-14 | -0.280273 px (-0.0%) | 2 | Yahoo Finance ^STOXX50E |
 | yf_^TNX | UST 10-yr yield (Cboe, x1) | 4.839 | 2026-12-15 | -0.02 px (-0.41%) | 2 | Yahoo Finance ^TNX |
 | yf_^TWII | Taiex | 37028.171875 | 2026-12-14 | +213.78125 px (+0.58%) | 2 | Yahoo Finance ^TWII |
 | yf_^TYX | UST 30-yr yield (Cboe) | 5.243 | 2026-12-15 | +0.001 px (+0.02%) | 2 | Yahoo Finance ^TYX |
