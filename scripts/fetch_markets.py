@@ -165,6 +165,7 @@ cftc("72hh-3qpy", {"088691": "Gold", "067651": "WTI crude", "084691": "Silver", 
 
 # ---------- Tier 2: exchange closes via Yahoo Finance chart API ----------
 YAHOO = {
+    "^TNX": "UST 10-yr yield (Cboe, x1)", "^FVX": "UST 5-yr yield (Cboe)", "^TYX": "UST 30-yr yield (Cboe)", "^IRX": "13-week T-bill yield (Cboe)",
     "^GSPC": "S&P 500", "^IXIC": "Nasdaq Composite", "^DJI": "Dow Jones", "^RUT": "Russell 2000", "^VIX": "VIX",
     "SPY": "SPY (cap-weight S&P)", "RSP": "RSP (equal-weight S&P)", "IWM": "IWM (small caps)", "QQQ": "QQQ",
     "SMH": "SMH (semis)", "KRE": "KRE (regional banks)", "XLK": "Tech (XLK)", "XLF": "Financials (XLF)",

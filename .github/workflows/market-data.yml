@@ -2,7 +2,7 @@ name: Market data feed
 on:
   schedule:
     - cron: "35 21 * * *"   # 5:35am SGT, after the US close; before the 6:41am paper run
-    - cron: "10 22 * * *"   # retry pass, 6:10am SGT
+    - cron: "15 22 * * *"   # second pass, 6:15am SGT (picks up late Treasury/FRED posts)
   push:
     branches: [main]
     paths: ["scripts/fetch_markets.py", ".github/workflows/market-data.yml"]
