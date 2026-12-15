@@ -1,0 +1,1957 @@
+{
+ "generated_utc": "2026-12-15T02:33:57Z",
+ "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
+ "positioning": [
+  {
+   "code": "097741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Japanese yen",
+   "net": -644,
+   "open_interest": 459519,
+   "report": "TFF futures only",
+   "week_change": 24868
+  },
+  {
+   "code": "099741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Euro",
+   "net": -81580,
+   "open_interest": 911914,
+   "report": "TFF futures only",
+   "week_change": -18879
+  },
+  {
+   "code": "096742",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "British pound",
+   "net": 7144,
+   "open_interest": 321465,
+   "report": "TFF futures only",
+   "week_change": -13549
+  },
+  {
+   "code": "232741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Australian dollar",
+   "net": 8728,
+   "open_interest": 515829,
+   "report": "TFF futures only",
+   "week_change": -893
+  },
+  {
+   "code": "090741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Canadian dollar",
+   "net": -57469,
+   "open_interest": 360559,
+   "report": "TFF futures only",
+   "week_change": 6887
+  },
+  {
+   "code": "092741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Swiss franc",
+   "net": -11754,
+   "open_interest": 141451,
+   "report": "TFF futures only",
+   "week_change": 301
+  },
+  {
+   "code": "112741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "New Zealand dollar",
+   "net": -22214,
+   "open_interest": 199526,
+   "report": "TFF futures only",
+   "week_change": -3207
+  },
+  {
+   "code": "095741",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "Mexican peso",
+   "net": 54727,
+   "open_interest": 337349,
+   "report": "TFF futures only",
+   "week_change": -4426
+  },
+  {
+   "code": "098662",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "US dollar index",
+   "net": -3780,
+   "open_interest": 53106,
+   "report": "TFF futures only",
+   "week_change": -2234
+  },
+  {
+   "code": "042601",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "UST 2-yr note",
+   "net": -1123673,
+   "open_interest": 3976329,
+   "report": "TFF futures only",
+   "week_change": 50746
+  },
+  {
+   "code": "043602",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "UST 10-yr note",
+   "net": -2617385,
+   "open_interest": 6314309,
+   "report": "TFF futures only",
+   "week_change": -148921
+  },
+  {
+   "code": "020601",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "UST bond",
+   "net": -127194,
+   "open_interest": 1882834,
+   "report": "TFF futures only",
+   "week_change": -24633
+  },
+  {
+   "code": "13874A",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "E-mini S&P 500",
+   "net": -228878,
+   "open_interest": 2156509,
+   "report": "TFF futures only",
+   "week_change": 19482
+  },
+  {
+   "code": "209742",
+   "date": "2026-12-08",
+   "holder": "leveraged funds",
+   "market": "E-mini Nasdaq-100",
+   "net": -830,
+   "open_interest": 293296,
+   "report": "TFF futures only",
+   "week_change": 17231
+  },
+  {
+   "code": "088691",
+   "date": "2026-12-08",
+   "holder": "managed money",
+   "market": "Gold",
+   "net": 98851,
+   "open_interest": 352525,
+   "report": "Disaggregated futures only",
+   "week_change": 6557
+  },
+  {
+   "code": "067651",
+   "date": "2026-12-08",
+   "holder": "managed money",
+   "market": "WTI crude",
+   "net": -5920,
+   "open_interest": 1859819,
+   "report": "Disaggregated futures only",
+   "week_change": -17882
+  },
+  {
+   "code": "084691",
+   "date": "2026-12-08",
+   "holder": "managed money",
+   "market": "Silver",
+   "net": -3400,
+   "open_interest": 114547,
+   "report": "Disaggregated futures only",
+   "week_change": -2263
+  },
+  {
+   "code": "085692",
+   "date": "2026-12-08",
+   "holder": "managed money",
+   "market": "Copper",
+   "net": 23426,
+   "open_interest": 288583,
+   "report": "Disaggregated futures only",
+   "week_change": 5085
+  }
+ ],
+ "series": {
+  "ecb_EURAUD": {
+   "change": 0.0022,
+   "change_pct": 0.13,
+   "change_unit": "AUD",
+   "date": "2026-12-14",
+   "label": "EUR/AUD ECB reference rate",
+   "prev": 1.6561,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "AUD",
+   "value": 1.6583
+  },
+  "ecb_EURCHF": {
+   "change": 0.0009,
+   "change_pct": 0.1,
+   "change_unit": "CHF",
+   "date": "2026-12-14",
+   "label": "EUR/CHF ECB reference rate",
+   "prev": 0.9297,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "CHF",
+   "value": 0.9306
+  },
+  "ecb_EURCNY": {
+   "change": -0.0318,
+   "change_pct": -0.44,
+   "change_unit": "CNY",
+   "date": "2026-12-14",
+   "label": "EUR/CNY ECB reference rate",
+   "prev": 7.2284,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "CNY",
+   "value": 7.1966
+  },
+  "ecb_EURGBP": {
+   "change": 0.00033,
+   "change_pct": 0.04,
+   "change_unit": "GBP",
+   "date": "2026-12-14",
+   "label": "EUR/GBP ECB reference rate",
+   "prev": 0.83505,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "GBP",
+   "value": 0.83538
+  },
+  "ecb_EURJPY": {
+   "change": -0.35,
+   "change_pct": -0.2,
+   "change_unit": "JPY",
+   "date": "2026-12-14",
+   "label": "EUR/JPY ECB reference rate",
+   "prev": 174.42,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "JPY",
+   "value": 174.07
+  },
+  "ecb_EURKRW": {
+   "change": -8.88,
+   "change_pct": -0.62,
+   "change_unit": "KRW",
+   "date": "2026-12-14",
+   "label": "EUR/KRW ECB reference rate",
+   "prev": 1434.19,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "KRW",
+   "value": 1425.31
+  },
+  "ecb_EURSGD": {
+   "change": -0.0056,
+   "change_pct": -0.4,
+   "change_unit": "SGD",
+   "date": "2026-12-14",
+   "label": "EUR/SGD ECB reference rate",
+   "prev": 1.4024,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "SGD",
+   "value": 1.3968
+  },
+  "ecb_EURUSD": {
+   "change": -0.0066,
+   "change_pct": -0.61,
+   "change_unit": "USD",
+   "date": "2026-12-14",
+   "label": "EUR/USD ECB reference rate",
+   "prev": 1.082,
+   "prev_date": "2026-12-11",
+   "source": "ECB",
+   "tier": 1,
+   "unit": "USD",
+   "value": 1.0754
+  },
+  "ecb_aaa_10Y": {
+   "change": -3.5,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "Euro area AAA govt yield 10Y (ECB)",
+   "prev": 3.200668,
+   "prev_date": "2026-12-10",
+   "source": "ECB YC",
+   "tier": 1,
+   "unit": "%",
+   "value": 3.166063
+  },
+  "ecb_aaa_2Y": {
+   "change": -5.2,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "Euro area AAA govt yield 2Y (ECB)",
+   "prev": 2.974553,
+   "prev_date": "2026-12-10",
+   "source": "ECB YC",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.922687
+  },
+  "fred_BAMLC0A0CM": {
+   "change": 2.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "US investment-grade OAS (ICE BofA)",
+   "prev": 0.97,
+   "prev_date": "2026-12-10",
+   "source": "FRED BAMLC0A0CM",
+   "tier": 1,
+   "unit": "%",
+   "value": 0.99
+  },
+  "fred_BAMLH0A0HYM2": {
+   "change": 4.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "US high-yield OAS (ICE BofA)",
+   "prev": 3.76,
+   "prev_date": "2026-12-10",
+   "source": "FRED BAMLH0A0HYM2",
+   "tier": 1,
+   "unit": "%",
+   "value": 3.8
+  },
+  "fred_BAMLH0A3HYC": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "US CCC & lower OAS (ICE BofA)",
+   "prev": 13.81,
+   "prev_date": "2026-12-10",
+   "source": "FRED BAMLH0A3HYC",
+   "tier": 1,
+   "unit": "%",
+   "value": 13.8
+  },
+  "fred_DCOILBRENTEU": {
+   "change": 6.17,
+   "change_pct": 6.48,
+   "change_unit": "$",
+   "date": "2026-12-08",
+   "label": "Brent spot (EIA)",
+   "prev": 95.19,
+   "prev_date": "2026-12-07",
+   "source": "FRED DCOILBRENTEU",
+   "tier": 1,
+   "unit": "$",
+   "value": 101.36
+  },
+  "fred_DCOILWTICO": {
+   "change": 0.63,
+   "change_pct": 0.75,
+   "change_unit": "$",
+   "date": "2026-12-08",
+   "label": "WTI spot (EIA)",
+   "prev": 83.58,
+   "prev_date": "2026-12-07",
+   "source": "FRED DCOILWTICO",
+   "tier": 1,
+   "unit": "$",
+   "value": 84.21
+  },
+  "fred_DEXCHUS": {
+   "change": 0.0027,
+   "change_pct": 0.04,
+   "change_unit": "CNY",
+   "date": "2026-12-11",
+   "label": "USD/CNY (Fed H.10)",
+   "prev": 6.6781,
+   "prev_date": "2026-12-10",
+   "source": "FRED DEXCHUS",
+   "tier": 1,
+   "unit": "CNY",
+   "value": 6.6808
+  },
+  "fred_DEXJPUS": {
+   "change": -0.13,
+   "change_pct": -0.08,
+   "change_unit": "JPY",
+   "date": "2026-12-11",
+   "label": "USD/JPY (Fed H.10 noon NY)",
+   "prev": 161.46,
+   "prev_date": "2026-12-10",
+   "source": "FRED DEXJPUS",
+   "tier": 1,
+   "unit": "JPY",
+   "value": 161.33
+  },
+  "fred_DEXKOUS": {
+   "change": -5.43,
+   "change_pct": -0.41,
+   "change_unit": "KRW",
+   "date": "2026-12-11",
+   "label": "USD/KRW (Fed H.10)",
+   "prev": 1330.71,
+   "prev_date": "2026-12-10",
+   "source": "FRED DEXKOUS",
+   "tier": 1,
+   "unit": "KRW",
+   "value": 1325.28
+  },
+  "fred_DEXSIUS": {
+   "change": 0.0009,
+   "change_pct": 0.07,
+   "change_unit": "SGD",
+   "date": "2026-12-11",
+   "label": "USD/SGD (Fed H.10)",
+   "prev": 1.296,
+   "prev_date": "2026-12-10",
+   "source": "FRED DEXSIUS",
+   "tier": 1,
+   "unit": "SGD",
+   "value": 1.2969
+  },
+  "fred_DEXTAUS": {
+   "change": 0.01,
+   "change_pct": 0.03,
+   "change_unit": "TWD",
+   "date": "2026-12-11",
+   "label": "USD/TWD (Fed H.10)",
+   "prev": 33.05,
+   "prev_date": "2026-12-10",
+   "source": "FRED DEXTAUS",
+   "tier": 1,
+   "unit": "TWD",
+   "value": 33.06
+  },
+  "fred_DFII10": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "10-yr TIPS real yield",
+   "prev": 2.8,
+   "prev_date": "2026-12-10",
+   "source": "FRED DFII10",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.79
+  },
+  "fred_DGS10": {
+   "change": -5.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "UST 10-yr",
+   "prev": 4.93,
+   "prev_date": "2026-12-10",
+   "source": "FRED DGS10",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.88
+  },
+  "fred_DGS2": {
+   "change": -4.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "UST 2-yr",
+   "prev": 4.78,
+   "prev_date": "2026-12-10",
+   "source": "FRED DGS2",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.74
+  },
+  "fred_DGS30": {
+   "change": -4.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "UST 30-yr",
+   "prev": 5.3,
+   "prev_date": "2026-12-10",
+   "source": "FRED DGS30",
+   "tier": 1,
+   "unit": "%",
+   "value": 5.26
+  },
+  "fred_DTWEXBGS": {
+   "change": -0.043,
+   "change_pct": -0.03,
+   "change_unit": "idx",
+   "date": "2026-12-11",
+   "label": "Fed broad dollar index",
+   "prev": 125.2032,
+   "prev_date": "2026-12-10",
+   "source": "FRED DTWEXBGS",
+   "tier": 1,
+   "unit": "idx",
+   "value": 125.1602
+  },
+  "fred_SOFR": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-11",
+   "label": "SOFR",
+   "prev": 4.15,
+   "prev_date": "2026-12-10",
+   "source": "FRED SOFR",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.13
+  },
+  "fred_T10YIE": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "10-yr breakeven inflation",
+   "prev": 2.09,
+   "prev_date": "2026-12-11",
+   "source": "FRED T10YIE",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.08
+  },
+  "fred_T5YIE": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "5-yr breakeven inflation",
+   "prev": 2.09,
+   "prev_date": "2026-12-11",
+   "source": "FRED T5YIE",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.07
+  },
+  "fred_VIXCLS": {
+   "change": -2.98,
+   "change_pct": -11.36,
+   "change_unit": "pts",
+   "date": "2026-12-11",
+   "label": "VIX",
+   "prev": 26.23,
+   "prev_date": "2026-12-10",
+   "source": "FRED VIXCLS",
+   "tier": 1,
+   "unit": "pts",
+   "value": 23.25
+  },
+  "jgb_10Y": {
+   "change": 0.5,
+   "change_unit": "bp",
+   "date": "2026/12/14",
+   "label": "JGB 10Y (Japan MOF)",
+   "prev": 2.586,
+   "prev_date": "2026/12/11",
+   "source": "Japan MOF",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.591
+  },
+  "jgb_2Y": {
+   "change": -0.5,
+   "change_unit": "bp",
+   "date": "2026/12/14",
+   "label": "JGB 2Y (Japan MOF)",
+   "prev": 1.796,
+   "prev_date": "2026/12/11",
+   "source": "Japan MOF",
+   "tier": 1,
+   "unit": "%",
+   "value": 1.791
+  },
+  "jgb_30Y": {
+   "change": -1.2,
+   "change_unit": "bp",
+   "date": "2026/12/14",
+   "label": "JGB 30Y (Japan MOF)",
+   "prev": 3.895,
+   "prev_date": "2026/12/11",
+   "source": "Japan MOF",
+   "tier": 1,
+   "unit": "%",
+   "value": 3.883
+  },
+  "tips_10YR": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury real yield 10 YR",
+   "prev": 2.79,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.78
+  },
+  "tips_20YR": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury real yield 20 YR",
+   "prev": 3.03,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 3.01
+  },
+  "tips_30YR": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury real yield 30 YR",
+   "prev": 3.17,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 3.15
+  },
+  "tips_5YR": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury real yield 5 YR",
+   "prev": 2.64,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.63
+  },
+  "tips_7YR": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury real yield 7 YR",
+   "prev": 2.71,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.69
+  },
+  "ust_1.5Month": {
+   "change": 2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 1.5 Month",
+   "prev": 4.32,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.34
+  },
+  "ust_10Yr": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 10 Yr",
+   "prev": 4.88,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.86
+  },
+  "ust_1Mo": {
+   "change": 0.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 1 Mo",
+   "prev": 4.29,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.29
+  },
+  "ust_1Yr": {
+   "change": 0.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 1 Yr",
+   "prev": 4.69,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.69
+  },
+  "ust_20Yr": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 20 Yr",
+   "prev": 5.3,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 5.28
+  },
+  "ust_2Mo": {
+   "change": 1.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 2 Mo",
+   "prev": 4.38,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.39
+  },
+  "ust_2Yr": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 2 Yr",
+   "prev": 4.74,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.72
+  },
+  "ust_30Yr": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 30 Yr",
+   "prev": 5.26,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 5.24
+  },
+  "ust_3Mo": {
+   "change": 2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 3 Mo",
+   "prev": 4.37,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.39
+  },
+  "ust_3Yr": {
+   "change": -2.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 3 Yr",
+   "prev": 4.72,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.7
+  },
+  "ust_4Mo": {
+   "change": 3.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 4 Mo",
+   "prev": 4.47,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.5
+  },
+  "ust_5Yr": {
+   "change": -3.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 5 Yr",
+   "prev": 4.73,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.7
+  },
+  "ust_6Mo": {
+   "change": 3.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 6 Mo",
+   "prev": 4.55,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.58
+  },
+  "ust_7Yr": {
+   "change": -4.0,
+   "change_unit": "bp",
+   "date": "2026-12-14",
+   "label": "Treasury par yield 7 Yr",
+   "prev": 4.8,
+   "prev_date": "2026-12-11",
+   "source": "US Treasury",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.76
+  },
+  "yf_000001.SS": {
+   "change": -9.066895,
+   "change_5d_pct": -0.44,
+   "change_pct": -0.25,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Shanghai Composite",
+   "prev": 3632.584961,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance 000001.SS",
+   "tier": 2,
+   "unit": "px",
+   "value": 3623.518066
+  },
+  "yf_AUDUSD=X": {
+   "change": -0.007255,
+   "change_5d_pct": -1.96,
+   "change_pct": -1.11,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "AUD/USD",
+   "prev": 0.652333,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance AUDUSD=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 0.645078
+  },
+  "yf_BTC-USD": {
+   "change": -2021.824219,
+   "change_5d_pct": -9.63,
+   "change_pct": -4.25,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Bitcoin",
+   "prev": 47585.773438,
+   "prev_date": "2026-12-13",
+   "source": "Yahoo Finance BTC-USD",
+   "tier": 2,
+   "unit": "px",
+   "value": 45563.949219
+  },
+  "yf_BZ=F": {
+   "change": -0.169998,
+   "change_5d_pct": -6.77,
+   "change_pct": -0.2,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Brent futures",
+   "prev": 84.779999,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance BZ=F",
+   "tier": 2,
+   "unit": "px",
+   "value": 84.610001
+  },
+  "yf_CL=F": {
+   "change": 0.0,
+   "change_5d_pct": -5.8,
+   "change_pct": 0.0,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "WTI futures",
+   "prev": 77.519997,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance CL=F",
+   "tier": 2,
+   "unit": "px",
+   "value": 77.519997
+  },
+  "yf_CNH=X": {
+   "date": "2026-12-15",
+   "label": "USD/CNH",
+   "prev": null,
+   "prev_date": null,
+   "source": "Yahoo Finance CNH=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 6.70258
+  },
+  "yf_DX-Y.NYB": {
+   "change": 0.026001,
+   "change_5d_pct": 1.15,
+   "change_pct": 0.02,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "DXY",
+   "prev": 105.919998,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance DX-Y.NYB",
+   "tier": 2,
+   "unit": "px",
+   "value": 105.945999
+  },
+  "yf_EURUSD=X": {
+   "change": -0.004148,
+   "change_5d_pct": -1.18,
+   "change_pct": -0.38,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "EUR/USD",
+   "prev": 1.078493,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance EURUSD=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 1.074345
+  },
+  "yf_GBPUSD=X": {
+   "change": -0.007383,
+   "change_5d_pct": -1.19,
+   "change_pct": -0.57,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "GBP/USD",
+   "prev": 1.291723,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance GBPUSD=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 1.28434
+  },
+  "yf_GC=F": {
+   "change": 2.899902,
+   "change_5d_pct": -2.75,
+   "change_pct": 0.08,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Gold futures",
+   "prev": 3689.600098,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance GC=F",
+   "tier": 2,
+   "unit": "px",
+   "value": 3692.5
+  },
+  "yf_HG=F": {
+   "change": 0.0355,
+   "change_5d_pct": -4.22,
+   "change_pct": 0.68,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Copper futures",
+   "prev": 5.235,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance HG=F",
+   "tier": 2,
+   "unit": "px",
+   "value": 5.2705
+  },
+  "yf_INR=X": {
+   "change": -0.210999,
+   "change_5d_pct": -0.6,
+   "change_pct": -0.23,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "USD/INR",
+   "prev": 92.380997,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance INR=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 92.169998
+  },
+  "yf_IVE": {
+   "change": -1.960007,
+   "change_5d_pct": -3.89,
+   "change_pct": -0.85,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "S&P 500 Value (IVE)",
+   "prev": 230.210007,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance IVE",
+   "tier": 2,
+   "unit": "px",
+   "value": 228.25
+  },
+  "yf_IVW": {
+   "change": -1.719994,
+   "change_5d_pct": -2.74,
+   "change_pct": -1.41,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "S&P 500 Growth (IVW)",
+   "prev": 122.199997,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance IVW",
+   "tier": 2,
+   "unit": "px",
+   "value": 120.480003
+  },
+  "yf_IWM": {
+   "change": -2.329987,
+   "change_5d_pct": -3.88,
+   "change_pct": -0.89,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "IWM (small caps)",
+   "prev": 263.25,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance IWM",
+   "tier": 2,
+   "unit": "px",
+   "value": 260.920013
+  },
+  "yf_JPY=X": {
+   "change": 0.395996,
+   "change_5d_pct": 0.92,
+   "change_pct": 0.25,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "USD/JPY",
+   "prev": 161.410004,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance JPY=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 161.806
+  },
+  "yf_KRE": {
+   "change": -0.990002,
+   "change_5d_pct": -6.35,
+   "change_pct": -1.58,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "KRE (regional banks)",
+   "prev": 62.540001,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance KRE",
+   "tier": 2,
+   "unit": "px",
+   "value": 61.549999
+  },
+  "yf_KRW=X": {
+   "change": 7.100098,
+   "change_5d_pct": 1.43,
+   "change_pct": 0.54,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "USD/KRW",
+   "prev": 1323.319946,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance KRW=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 1330.420044
+  },
+  "yf_QQQ": {
+   "change": -8.77002,
+   "change_5d_pct": -1.92,
+   "change_pct": -1.37,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "QQQ",
+   "prev": 640.570007,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance QQQ",
+   "tier": 2,
+   "unit": "px",
+   "value": 631.799988
+  },
+  "yf_RSP": {
+   "change": -1.680008,
+   "change_5d_pct": -3.47,
+   "change_pct": -0.79,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "RSP (equal-weight S&P)",
+   "prev": 211.910004,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance RSP",
+   "tier": 2,
+   "unit": "px",
+   "value": 210.229996
+  },
+  "yf_SGD=X": {
+   "change": 0.0032,
+   "change_5d_pct": 0.55,
+   "change_pct": 0.25,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "USD/SGD",
+   "prev": 1.29662,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance SGD=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 1.29982
+  },
+  "yf_SI=F": {
+   "change": 0.385002,
+   "change_5d_pct": -6.25,
+   "change_pct": 0.92,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Silver futures",
+   "prev": 41.73,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance SI=F",
+   "tier": 2,
+   "unit": "px",
+   "value": 42.115002
+  },
+  "yf_SMH": {
+   "change": -12.149994,
+   "change_5d_pct": -1.99,
+   "change_pct": -2.85,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "SMH (semis)",
+   "prev": 427.029999,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance SMH",
+   "tier": 2,
+   "unit": "px",
+   "value": 414.880005
+  },
+  "yf_SPY": {
+   "change": -7.859985,
+   "change_5d_pct": -3.29,
+   "change_pct": -1.11,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "SPY (cap-weight S&P)",
+   "prev": 705.289978,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance SPY",
+   "tier": 2,
+   "unit": "px",
+   "value": 697.429993
+  },
+  "yf_TWD=X": {
+   "change": 0.0896,
+   "change_5d_pct": 0.51,
+   "change_pct": 0.27,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "USD/TWD",
+   "prev": 33.044399,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance TWD=X",
+   "tier": 2,
+   "unit": "px",
+   "value": 33.133999
+  },
+  "yf_XLB": {
+   "change": -0.760002,
+   "change_5d_pct": -5.07,
+   "change_pct": -1.52,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Materials (XLB)",
+   "prev": 49.860001,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLB",
+   "tier": 2,
+   "unit": "px",
+   "value": 49.099998
+  },
+  "yf_XLC": {
+   "change": -2.130005,
+   "change_5d_pct": -0.96,
+   "change_pct": -1.92,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Comm services (XLC)",
+   "prev": 110.980003,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLC",
+   "tier": 2,
+   "unit": "px",
+   "value": 108.849998
+  },
+  "yf_XLE": {
+   "change": -0.540001,
+   "change_5d_pct": -6.74,
+   "change_pct": -0.92,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Energy (XLE)",
+   "prev": 58.82,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLE",
+   "tier": 2,
+   "unit": "px",
+   "value": 58.279999
+  },
+  "yf_XLF": {
+   "change": -0.650002,
+   "change_5d_pct": -4.6,
+   "change_pct": -1.2,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Financials (XLF)",
+   "prev": 54.310001,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLF",
+   "tier": 2,
+   "unit": "px",
+   "value": 53.66
+  },
+  "yf_XLI": {
+   "change": -1.380005,
+   "change_5d_pct": -2.85,
+   "change_pct": -0.84,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Industrials (XLI)",
+   "prev": 163.529999,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLI",
+   "tier": 2,
+   "unit": "px",
+   "value": 162.149994
+  },
+  "yf_XLK": {
+   "change": -2.880005,
+   "change_5d_pct": -2.57,
+   "change_pct": -1.85,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Tech (XLK)",
+   "prev": 156.070007,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLK",
+   "tier": 2,
+   "unit": "px",
+   "value": 153.190002
+  },
+  "yf_XLP": {
+   "change": -0.229996,
+   "change_5d_pct": -3.68,
+   "change_pct": -0.26,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Staples (XLP)",
+   "prev": 89.279999,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLP",
+   "tier": 2,
+   "unit": "px",
+   "value": 89.050003
+  },
+  "yf_XLRE": {
+   "change": -0.029999,
+   "change_5d_pct": -1.47,
+   "change_pct": -0.07,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Real estate (XLRE)",
+   "prev": 43.57,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLRE",
+   "tier": 2,
+   "unit": "px",
+   "value": 43.540001
+  },
+  "yf_XLU": {
+   "change": 0.34,
+   "change_5d_pct": -4.55,
+   "change_pct": 0.81,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Utilities (XLU)",
+   "prev": 41.810001,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLU",
+   "tier": 2,
+   "unit": "px",
+   "value": 42.150002
+  },
+  "yf_XLV": {
+   "change": -1.060013,
+   "change_5d_pct": -3.74,
+   "change_pct": -0.59,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Health care (XLV)",
+   "prev": 179.460007,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLV",
+   "tier": 2,
+   "unit": "px",
+   "value": 178.399994
+  },
+  "yf_XLY": {
+   "change": 0.160004,
+   "change_5d_pct": -1.62,
+   "change_pct": 0.14,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Discretionary (XLY)",
+   "prev": 115.269997,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance XLY",
+   "tier": 2,
+   "unit": "px",
+   "value": 115.43
+  },
+  "yf_^DJI": {
+   "change": -494.328125,
+   "change_5d_pct": -3.81,
+   "change_pct": -1.01,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Dow Jones",
+   "prev": 48993.878906,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^DJI",
+   "tier": 2,
+   "unit": "px",
+   "value": 48499.550781
+  },
+  "yf_^FTSE": {
+   "change": -33.200195,
+   "change_5d_pct": -2.0,
+   "change_pct": -0.31,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "FTSE 100",
+   "prev": 10790.900391,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^FTSE",
+   "tier": 2,
+   "unit": "px",
+   "value": 10757.700195
+  },
+  "yf_^GDAXI": {
+   "change": 42.720703,
+   "change_5d_pct": -1.71,
+   "change_pct": 0.17,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "DAX",
+   "prev": 25315.599609,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^GDAXI",
+   "tier": 2,
+   "unit": "px",
+   "value": 25358.320312
+  },
+  "yf_^GSPC": {
+   "change": -81.589844,
+   "change_5d_pct": -3.29,
+   "change_pct": -1.15,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "S&P 500",
+   "prev": 7066.169922,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^GSPC",
+   "tier": 2,
+   "unit": "px",
+   "value": 6984.580078
+  },
+  "yf_^HSI": {
+   "change": -272.148438,
+   "change_5d_pct": -2.18,
+   "change_pct": -1.22,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Hang Seng",
+   "prev": 22332.369141,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance ^HSI",
+   "tier": 2,
+   "unit": "px",
+   "value": 22060.220703
+  },
+  "yf_^IXIC": {
+   "change": -279.210938,
+   "change_5d_pct": -2.17,
+   "change_pct": -1.18,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Nasdaq Composite",
+   "prev": 23587.960938,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^IXIC",
+   "tier": 2,
+   "unit": "px",
+   "value": 23308.75
+  },
+  "yf_^KS11": {
+   "change": -178.890137,
+   "change_5d_pct": -7.06,
+   "change_pct": -3.49,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Kospi",
+   "prev": 5131.240234,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance ^KS11",
+   "tier": 2,
+   "unit": "px",
+   "value": 4952.350098
+  },
+  "yf_^N225": {
+   "change": -587.328125,
+   "change_5d_pct": -3.19,
+   "change_pct": -1.0,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Nikkei 225",
+   "prev": 58683.558594,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance ^N225",
+   "tier": 2,
+   "unit": "px",
+   "value": 58096.230469
+  },
+  "yf_^RUT": {
+   "change": -25.581787,
+   "change_5d_pct": -3.84,
+   "change_pct": -0.97,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Russell 2000",
+   "prev": 2646.159912,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^RUT",
+   "tier": 2,
+   "unit": "px",
+   "value": 2620.578125
+  },
+  "yf_^STI": {
+   "change": -42.109863,
+   "change_5d_pct": -3.25,
+   "change_pct": -0.87,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "STI",
+   "prev": 4821.839844,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance ^STI",
+   "tier": 2,
+   "unit": "px",
+   "value": 4779.72998
+  },
+  "yf_^STOXX50E": {
+   "change": -0.280273,
+   "change_5d_pct": -1.83,
+   "change_pct": -0.0,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "Euro Stoxx 50",
+   "prev": 6075.430176,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^STOXX50E",
+   "tier": 2,
+   "unit": "px",
+   "value": 6075.149902
+  },
+  "yf_^TWII": {
+   "change": -960.382812,
+   "change_5d_pct": -7.46,
+   "change_pct": -2.59,
+   "change_unit": "px",
+   "date": "2026-12-15",
+   "label": "Taiex",
+   "prev": 37028.171875,
+   "prev_date": "2026-12-14",
+   "source": "Yahoo Finance ^TWII",
+   "tier": 2,
+   "unit": "px",
+   "value": 36067.789062
+  },
+  "yf_^VIX": {
+   "change": 1.360001,
+   "change_5d_pct": 5.8,
+   "change_pct": 5.85,
+   "change_unit": "px",
+   "date": "2026-12-14",
+   "label": "VIX",
+   "prev": 23.25,
+   "prev_date": "2026-12-11",
+   "source": "Yahoo Finance ^VIX",
+   "tier": 2,
+   "unit": "px",
+   "value": 24.610001
+  }
+ },
+ "sources": {
+  "CFTC Disaggregated futures only": {
+   "items": 4,
+   "ok": true,
+   "tier": 1,
+   "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
+  },
+  "CFTC TFF futures only": {
+   "items": 14,
+   "ok": true,
+   "tier": 1,
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+  },
+  "ECB reference rates": {
+   "items": 8,
+   "ok": true,
+   "tier": 1,
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  },
+  "ECB yield curve 10Y": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?lastNObservations=5&format=csvdata"
+  },
+  "ECB yield curve 2Y": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?lastNObservations=5&format=csvdata"
+  },
+  "FRED BAMLC0A0CM": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-11-24"
+  },
+  "FRED BAMLH0A0HYM2": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-24"
+  },
+  "FRED BAMLH0A3HYC": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2026-11-24"
+  },
+  "FRED DCOILBRENTEU": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-11-24"
+  },
+  "FRED DCOILWTICO": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-11-24"
+  },
+  "FRED DEXCHUS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2026-11-24"
+  },
+  "FRED DEXJPUS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2026-11-24"
+  },
+  "FRED DEXKOUS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2026-11-24"
+  },
+  "FRED DEXSIUS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSIUS&cosd=2026-11-24"
+  },
+  "FRED DEXTAUS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-11-24"
+  },
+  "FRED DFII10": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-11-24"
+  },
+  "FRED DGS10": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-24"
+  },
+  "FRED DGS2": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-24"
+  },
+  "FRED DGS30": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2026-11-24"
+  },
+  "FRED DTWEXBGS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-11-24"
+  },
+  "FRED SOFR": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2026-11-24"
+  },
+  "FRED T10YIE": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-11-24"
+  },
+  "FRED T5YIE": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2026-11-24"
+  },
+  "FRED VIXCLS": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-11-24"
+  },
+  "Japan MOF JGB": {
+   "items": 3,
+   "ok": true,
+   "tier": 1,
+   "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+  },
+  "US Treasury daily_treasury_real_yield_curve": {
+   "items": 5,
+   "ok": true,
+   "tier": 1,
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  },
+  "US Treasury daily_treasury_yield_curve": {
+   "items": 14,
+   "ok": true,
+   "tier": 1,
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  },
+  "Yahoo 000001.SS": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS"
+  },
+  "Yahoo AUDUSD=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX"
+  },
+  "Yahoo BTC-USD": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD"
+  },
+  "Yahoo BZ=F": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF"
+  },
+  "Yahoo CL=F": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF"
+  },
+  "Yahoo CNH=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNH%3DX"
+  },
+  "Yahoo DX-Y.NYB": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB"
+  },
+  "Yahoo EURUSD=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX"
+  },
+  "Yahoo GBPUSD=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPUSD%3DX"
+  },
+  "Yahoo GC=F": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF"
+  },
+  "Yahoo HG=F": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF"
+  },
+  "Yahoo INR=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX"
+  },
+  "Yahoo IVE": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IVE"
+  },
+  "Yahoo IVW": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IVW"
+  },
+  "Yahoo IWM": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM"
+  },
+  "Yahoo JPY=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX"
+  },
+  "Yahoo KRE": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRE"
+  },
+  "Yahoo KRW=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX"
+  },
+  "Yahoo QQQ": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ"
+  },
+  "Yahoo RSP": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP"
+  },
+  "Yahoo SGD=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGD%3DX"
+  },
+  "Yahoo SI=F": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF"
+  },
+  "Yahoo SMH": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH"
+  },
+  "Yahoo SPY": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
+  },
+  "Yahoo TWD=X": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX"
+  },
+  "Yahoo XLB": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB"
+  },
+  "Yahoo XLC": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLC"
+  },
+  "Yahoo XLE": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE"
+  },
+  "Yahoo XLF": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF"
+  },
+  "Yahoo XLI": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI"
+  },
+  "Yahoo XLK": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK"
+  },
+  "Yahoo XLP": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP"
+  },
+  "Yahoo XLRE": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLRE"
+  },
+  "Yahoo XLU": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU"
+  },
+  "Yahoo XLV": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV"
+  },
+  "Yahoo XLY": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY"
+  },
+  "Yahoo ^DJI": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI"
+  },
+  "Yahoo ^FTSE": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFTSE"
+  },
+  "Yahoo ^GDAXI": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI"
+  },
+  "Yahoo ^GSPC": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC"
+  },
+  "Yahoo ^HSI": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI"
+  },
+  "Yahoo ^IXIC": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC"
+  },
+  "Yahoo ^KS11": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11"
+  },
+  "Yahoo ^N225": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225"
+  },
+  "Yahoo ^RUT": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT"
+  },
+  "Yahoo ^STI": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI"
+  },
+  "Yahoo ^STOXX50E": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E"
+  },
+  "Yahoo ^TWII": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII"
+  },
+  "Yahoo ^VIX": {
+   "items": 1,
+   "ok": true,
+   "tier": 2,
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX"
+  }
+ }
+}
