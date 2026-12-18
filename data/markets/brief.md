@@ -1,137 +1,136 @@
-# Market data feed · generated 2026-12-17T22:46:57Z
+# Market data feed · generated 2026-12-18T22:06:47Z
 
-Sources OK: 80/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
+Sources OK: 66/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
 | Key | Label | Value | Date | Change | Tier | Source |
 |---|---|---|---|---|---|---|
-| ecb_EURAUD | EUR/AUD ECB reference rate | 1.6631 | 2026-12-17 | -0.0092 AUD (-0.55%) | 1 | ECB |
-| ecb_EURCHF | EUR/CHF ECB reference rate | 0.9302 | 2026-12-17 | -0.0024 CHF (-0.26%) | 1 | ECB |
-| ecb_EURCNY | EUR/CNY ECB reference rate | 7.1818 | 2026-12-17 | -0.0025 CNY (-0.03%) | 1 | ECB |
-| ecb_EURGBP | EUR/GBP ECB reference rate | 0.83848 | 2026-12-17 | -0.00037 GBP (-0.04%) | 1 | ECB |
-| ecb_EURJPY | EUR/JPY ECB reference rate | 172.65 | 2026-12-17 | -0.77 JPY (-0.44%) | 1 | ECB |
-| ecb_EURKRW | EUR/KRW ECB reference rate | 1440.18 | 2026-12-17 | -6.47 KRW (-0.45%) | 1 | ECB |
-| ecb_EURSGD | EUR/SGD ECB reference rate | 1.3942 | 2026-12-17 | -0.0002 SGD (-0.01%) | 1 | ECB |
-| ecb_EURUSD | EUR/USD ECB reference rate | 1.0711 | 2026-12-17 | +0.0007 USD (+0.07%) | 1 | ECB |
-| ecb_aaa_10Y | Euro area AAA govt yield 10Y (ECB) | 3.152374 | 2026-12-16 | -0.6 bp | 1 | ECB YC |
-| ecb_aaa_2Y | Euro area AAA govt yield 2Y (ECB) | 2.867134 | 2026-12-16 | -5.4 bp | 1 | ECB YC |
-| fred_BAMLC0A0CM | US investment-grade OAS (ICE BofA) | 1.03 | 2026-12-16 | +0.0 bp | 1 | FRED BAMLC0A0CM |
-| fred_BAMLH0A0HYM2 | US high-yield OAS (ICE BofA) | 3.89 | 2026-12-16 | -2.0 bp | 1 | FRED BAMLH0A0HYM2 |
-| fred_BAMLH0A3HYC | US CCC & lower OAS (ICE BofA) | 13.7 | 2026-12-16 | +0.0 bp | 1 | FRED BAMLH0A3HYC |
+| ecb_EURAUD | EUR/AUD ECB reference rate | 1.6548 | 2026-12-18 | -0.0083 AUD (-0.5%) | 1 | ECB |
+| ecb_EURCHF | EUR/CHF ECB reference rate | 0.9293 | 2026-12-18 | -0.0009 CHF (-0.1%) | 1 | ECB |
+| ecb_EURCNY | EUR/CNY ECB reference rate | 7.1757 | 2026-12-18 | -0.0061 CNY (-0.08%) | 1 | ECB |
+| ecb_EURGBP | EUR/GBP ECB reference rate | 0.83648 | 2026-12-18 | -0.002 GBP (-0.24%) | 1 | ECB |
+| ecb_EURJPY | EUR/JPY ECB reference rate | 172.87 | 2026-12-18 | +0.22 JPY (+0.13%) | 1 | ECB |
+| ecb_EURKRW | EUR/KRW ECB reference rate | 1439.74 | 2026-12-18 | -0.44 KRW (-0.03%) | 1 | ECB |
+| ecb_EURSGD | EUR/SGD ECB reference rate | 1.3933 | 2026-12-18 | -0.0009 SGD (-0.06%) | 1 | ECB |
+| ecb_EURUSD | EUR/USD ECB reference rate | 1.0704 | 2026-12-18 | -0.0007 USD (-0.07%) | 1 | ECB |
+| ecb_aaa_10Y | Euro area AAA govt yield 10Y (ECB) | 3.213925 | 2026-12-17 | +6.2 bp | 1 | ECB YC |
+| ecb_aaa_2Y | Euro area AAA govt yield 2Y (ECB) | 2.969439 | 2026-12-17 | +10.2 bp | 1 | ECB YC |
+| fred_BAMLH0A3HYC | US CCC & lower OAS (ICE BofA) | 13.54 | 2026-12-17 | -16.0 bp | 1 | FRED BAMLH0A3HYC |
 | fred_DCOILBRENTEU | Brent spot (EIA) | 83.33 | 2026-12-15 | -0.95 $ (-1.13%) | 1 | FRED DCOILBRENTEU |
-| fred_DCOILWTICO | WTI spot (EIA) | 77.73 | 2026-12-15 | -1.46 $ (-1.84%) | 1 | FRED DCOILWTICO |
-| fred_DEXCHUS | USD/CNY (Fed H.10) | 6.6808 | 2026-12-11 | +0.0027 CNY (+0.04%) | 1 | FRED DEXCHUS |
-| fred_DEXJPUS | USD/JPY (Fed H.10 noon NY) | 161.33 | 2026-12-11 | -0.13 JPY (-0.08%) | 1 | FRED DEXJPUS |
-| fred_DEXKOUS | USD/KRW (Fed H.10) | 1325.28 | 2026-12-11 | -5.43 KRW (-0.41%) | 1 | FRED DEXKOUS |
-| fred_DEXSIUS | USD/SGD (Fed H.10) | 1.2969 | 2026-12-11 | +0.0009 SGD (+0.07%) | 1 | FRED DEXSIUS |
-| fred_DEXTAUS | USD/TWD (Fed H.10) | 33.06 | 2026-12-11 | +0.01 TWD (+0.03%) | 1 | FRED DEXTAUS |
-| fred_DFII10 | 10-yr TIPS real yield | 2.81 | 2026-12-16 | +4.0 bp | 1 | FRED DFII10 |
-| fred_DGS10 | UST 10-yr | 4.9 | 2026-12-16 | +6.0 bp | 1 | FRED DGS10 |
-| fred_DGS2 | UST 2-yr | 4.71 | 2026-12-16 | +4.0 bp | 1 | FRED DGS2 |
-| fred_DGS30 | UST 30-yr | 5.3 | 2026-12-16 | +6.0 bp | 1 | FRED DGS30 |
-| fred_DTWEXBGS | Fed broad dollar index | 125.1602 | 2026-12-11 | -0.043 idx (-0.03%) | 1 | FRED DTWEXBGS |
-| fred_SOFR | SOFR | 4.18 | 2026-12-16 | -2.0 bp | 1 | FRED SOFR |
-| fred_T10YIE | 10-yr breakeven inflation | 2.13 | 2026-12-17 | +4.0 bp | 1 | FRED T10YIE |
-| fred_T5YIE | 5-yr breakeven inflation | 2.11 | 2026-12-17 | +4.0 bp | 1 | FRED T5YIE |
-| fred_VIXCLS | VIX | 23.77 | 2026-12-16 | -1.63 pts (-6.42%) | 1 | FRED VIXCLS |
-| jgb_10Y | JGB 10Y (Japan MOF) | 2.614 | 2026/12/16 | -0.7 bp | 1 | Japan MOF |
-| jgb_2Y | JGB 2Y (Japan MOF) | 1.822 | 2026/12/16 | +0.5 bp | 1 | Japan MOF |
-| jgb_30Y | JGB 30Y (Japan MOF) | 3.867 | 2026/12/16 | -1.2 bp | 1 | Japan MOF |
-| tips_10YR | Treasury real yield 10 YR | 2.86 | 2026-12-17 | +5.0 bp | 1 | US Treasury |
-| tips_20YR | Treasury real yield 20 YR | 3.1 | 2026-12-17 | +5.0 bp | 1 | US Treasury |
-| tips_30YR | Treasury real yield 30 YR | 3.24 | 2026-12-17 | +5.0 bp | 1 | US Treasury |
-| tips_5YR | Treasury real yield 5 YR | 2.71 | 2026-12-17 | +5.0 bp | 1 | US Treasury |
-| tips_7YR | Treasury real yield 7 YR | 2.78 | 2026-12-17 | +6.0 bp | 1 | US Treasury |
-| ust_1.5Month | Treasury par yield 1.5 Month | 4.34 | 2026-12-17 | +0.0 bp | 1 | US Treasury |
-| ust_10Yr | Treasury par yield 10 Yr | 4.99 | 2026-12-17 | +9.0 bp | 1 | US Treasury |
-| ust_1Mo | Treasury par yield 1 Mo | 4.31 | 2026-12-17 | +1.0 bp | 1 | US Treasury |
-| ust_1Yr | Treasury par yield 1 Yr | 4.73 | 2026-12-17 | +4.0 bp | 1 | US Treasury |
-| ust_20Yr | Treasury par yield 20 Yr | 5.41 | 2026-12-17 | +8.0 bp | 1 | US Treasury |
-| ust_2Mo | Treasury par yield 2 Mo | 4.44 | 2026-12-17 | +4.0 bp | 1 | US Treasury |
-| ust_2Yr | Treasury par yield 2 Yr | 4.81 | 2026-12-17 | +10.0 bp | 1 | US Treasury |
-| ust_30Yr | Treasury par yield 30 Yr | 5.38 | 2026-12-17 | +8.0 bp | 1 | US Treasury |
-| ust_3Mo | Treasury par yield 3 Mo | 4.4 | 2026-12-17 | +1.0 bp | 1 | US Treasury |
-| ust_3Yr | Treasury par yield 3 Yr | 4.81 | 2026-12-17 | +11.0 bp | 1 | US Treasury |
-| ust_4Mo | Treasury par yield 4 Mo | 4.52 | 2026-12-17 | +2.0 bp | 1 | US Treasury |
-| ust_5Yr | Treasury par yield 5 Yr | 4.82 | 2026-12-17 | +9.0 bp | 1 | US Treasury |
-| ust_6Mo | Treasury par yield 6 Mo | 4.6 | 2026-12-17 | +2.0 bp | 1 | US Treasury |
-| ust_7Yr | Treasury par yield 7 Yr | 4.89 | 2026-12-17 | +9.0 bp | 1 | US Treasury |
-| yf_000001.SS | Shanghai Composite | 3622.138916 | 2026-12-16 | -5.425049 px (-0.15%) | 2 | Yahoo Finance 000001.SS |
-| yf_AUDUSD=X | AUD/USD | 0.644828 | 2026-12-17 | +0.001809 px (+0.28%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 45720.089844 | 2026-12-17 | +1731.550781 px (+3.94%) | 2 | Yahoo Finance BTC-USD |
-| yf_BZ=F | Brent futures | 87.459999 | 2026-12-17 | +1.279999 px (+1.49%) | 2 | Yahoo Finance BZ=F |
-| yf_CL=F | WTI futures | 80.639999 | 2026-12-17 | +2.300003 px (+2.94%) | 2 | Yahoo Finance CL=F |
-| yf_CNH=X | USD/CNH | 6.71301 | 2026-12-17 |  | 2 | Yahoo Finance CNH=X |
-| yf_DX-Y.NYB | DXY | 106.052002 | 2026-12-17 | -0.568001 px (-0.53%) | 2 | Yahoo Finance DX-Y.NYB |
-| yf_EURUSD=X | EUR/USD | 1.072846 | 2026-12-17 | -0.003117 px (-0.29%) | 2 | Yahoo Finance EURUSD=X |
-| yf_GBPUSD=X | GBP/USD | 1.278985 | 2026-12-17 | -0.005075 px (-0.4%) | 2 | Yahoo Finance GBPUSD=X |
-| yf_GC=F | Gold futures | 3714.199951 | 2026-12-17 | +75.399902 px (+2.07%) | 2 | Yahoo Finance GC=F |
-| yf_HG=F | Copper futures | 5.487 | 2026-12-17 | +0.2645 px (+5.06%) | 2 | Yahoo Finance HG=F |
-| yf_INR=X | USD/INR | 92.282997 | 2026-12-17 | +0.272995 px (+0.3%) | 2 | Yahoo Finance INR=X |
-| yf_IVE | S&P 500 Value (IVE) | 229.050003 | 2026-12-17 | +4.26001 px (+1.9%) | 2 | Yahoo Finance IVE |
-| yf_IVW | S&P 500 Growth (IVW) | 126.449997 | 2026-12-17 | +5.529999 px (+4.57%) | 2 | Yahoo Finance IVW |
-| yf_IWM | IWM (small caps) | 264.920013 | 2026-12-17 | +6.380005 px (+2.47%) | 2 | Yahoo Finance IWM |
-| yf_JPY=X | USD/JPY | 161.453003 | 2026-12-17 | -0.339996 px (-0.21%) | 2 | Yahoo Finance JPY=X |
-| yf_KRE | KRE (regional banks) | 61.330002 | 2026-12-17 | +0.790001 px (+1.3%) | 2 | Yahoo Finance KRE |
-| yf_KRW=X | USD/KRW | 1339.849976 | 2026-12-17 | -1.040039 px (-0.08%) | 2 | Yahoo Finance KRW=X |
-| yf_QQQ | QQQ | 667.390015 | 2026-12-17 | +28.450012 px (+4.45%) | 2 | Yahoo Finance QQQ |
-| yf_RSP | RSP (equal-weight S&P) | 212.570007 | 2026-12-17 | +3.610001 px (+1.73%) | 2 | Yahoo Finance RSP |
-| yf_SGD=X | USD/SGD | 1.30054 | 2026-12-17 | +0.00043 px (+0.03%) | 2 | Yahoo Finance SGD=X |
-| yf_SI=F | Silver futures | 43.610001 | 2026-12-17 | +2.229 px (+5.39%) | 2 | Yahoo Finance SI=F |
-| yf_SMH | SMH (semis) | 468.279999 | 2026-12-17 | +35.98999 px (+8.33%) | 2 | Yahoo Finance SMH |
-| yf_SPY | SPY (cap-weight S&P) | 719.140015 | 2026-12-17 | +22.98999 px (+3.3%) | 2 | Yahoo Finance SPY |
-| yf_TWD=X | USD/TWD | 33.105 | 2026-12-17 | +0.001099 px (+0.0%) | 2 | Yahoo Finance TWD=X |
-| yf_XLB | Materials (XLB) | 48.470001 | 2026-12-17 | +0.530003 px (+1.11%) | 2 | Yahoo Finance XLB |
-| yf_XLC | Comm services (XLC) | 111.120003 | 2026-12-17 | +2.32 px (+2.13%) | 2 | Yahoo Finance XLC |
-| yf_XLE | Energy (XLE) | 58.689999 | 2026-12-17 | +1.5 px (+2.62%) | 2 | Yahoo Finance XLE |
-| yf_XLF | Financials (XLF) | 54.25 | 2026-12-17 | +1.080002 px (+2.03%) | 2 | Yahoo Finance XLF |
-| yf_XLI | Industrials (XLI) | 163.639999 | 2026-12-17 | +3.520004 px (+2.2%) | 2 | Yahoo Finance XLI |
-| yf_XLK | Tech (XLK) | 165.479996 | 2026-12-17 | +8.940002 px (+5.71%) | 2 | Yahoo Finance XLK |
-| yf_XLP | Staples (XLP) | 88.019997 | 2026-12-17 | +0.299995 px (+0.34%) | 2 | Yahoo Finance XLP |
-| yf_XLRE | Real estate (XLRE) | 44.209999 | 2026-12-17 | +0.450001 px (+1.03%) | 2 | Yahoo Finance XLRE |
-| yf_XLU | Utilities (XLU) | 42.720001 | 2026-12-17 | +0.760002 px (+1.81%) | 2 | Yahoo Finance XLU |
-| yf_XLV | Health care (XLV) | 177.800003 | 2026-12-17 | +1.460007 px (+0.83%) | 2 | Yahoo Finance XLV |
-| yf_XLY | Discretionary (XLY) | 115.360001 | 2026-12-17 | +2.029999 px (+1.79%) | 2 | Yahoo Finance XLY |
-| yf_^DJI | Dow Jones | 48973.789062 | 2026-12-17 | +1057.367188 px (+2.21%) | 2 | Yahoo Finance ^DJI |
-| yf_^FTSE | FTSE 100 | 10596.25 | 2026-12-17 | +99.650391 px (+0.95%) | 2 | Yahoo Finance ^FTSE |
-| yf_^FVX | UST 5-yr yield (Cboe) | 4.805 | 2026-12-17 | +0.08 px (+1.69%) | 2 | Yahoo Finance ^FVX |
-| yf_^GDAXI | DAX | 25175.509766 | 2026-12-17 | +352.140625 px (+1.42%) | 2 | Yahoo Finance ^GDAXI |
-| yf_^GSPC | S&P 500 | 7196.600098 | 2026-12-17 | +222.52002 px (+3.19%) | 2 | Yahoo Finance ^GSPC |
-| yf_^HSI | Hang Seng | 21956.810547 | 2026-12-16 | -169.548828 px (-0.77%) | 2 | Yahoo Finance ^HSI |
-| yf_^IRX | 13-week T-bill yield (Cboe) | 4.28 | 2026-12-17 | +0.005 px (+0.12%) | 2 | Yahoo Finance ^IRX |
-| yf_^IXIC | Nasdaq Composite | 24420.175781 | 2026-12-17 | +971.675781 px (+4.14%) | 2 | Yahoo Finance ^IXIC |
-| yf_^KS11 | Kospi | 5039.689941 | 2026-12-16 | +29.649902 px (+0.59%) | 2 | Yahoo Finance ^KS11 |
-| yf_^N225 | Nikkei 225 | 58033.109375 | 2026-12-16 | -165.101562 px (-0.28%) | 2 | Yahoo Finance ^N225 |
-| yf_^RUT | Russell 2000 | 2667.862793 | 2026-12-17 | +61.092773 px (+2.34%) | 2 | Yahoo Finance ^RUT |
-| yf_^STI | STI | 4754.799805 | 2026-12-16 | -4.720215 px (-0.1%) | 2 | Yahoo Finance ^STI |
-| yf_^STOXX50E | Euro Stoxx 50 | 6051.279785 | 2026-12-17 | +102.55957 px (+1.72%) | 2 | Yahoo Finance ^STOXX50E |
-| yf_^TNX | UST 10-yr yield (Cboe, x1) | 4.971 | 2026-12-17 | +0.076 px (+1.55%) | 2 | Yahoo Finance ^TNX |
-| yf_^TWII | Taiex | 36866.519531 | 2026-12-16 | +764.460938 px (+2.12%) | 2 | Yahoo Finance ^TWII |
-| yf_^TYX | UST 30-yr yield (Cboe) | 5.364 | 2026-12-17 | +0.066 px (+1.25%) | 2 | Yahoo Finance ^TYX |
-| yf_^VIX | VIX | 20.379999 | 2026-12-17 | -3.390001 px (-14.26%) | 2 | Yahoo Finance ^VIX |
+| fred_DFII10 | 10-yr TIPS real yield | 2.86 | 2026-12-17 | +5.0 bp | 1 | FRED DFII10 |
+| fred_DGS2 | UST 2-yr | 4.81 | 2026-12-17 | +10.0 bp | 1 | FRED DGS2 |
+| fred_VIXCLS | VIX | 20.38 | 2026-12-17 | -3.39 pts (-14.26%) | 1 | FRED VIXCLS |
+| jgb_10Y | JGB 10Y (Japan MOF) | 2.701 | 2026/12/17 | +8.7 bp | 1 | Japan MOF |
+| jgb_2Y | JGB 2Y (Japan MOF) | 1.865 | 2026/12/17 | +4.3 bp | 1 | Japan MOF |
+| jgb_30Y | JGB 30Y (Japan MOF) | 3.939 | 2026/12/17 | +7.2 bp | 1 | Japan MOF |
+| tips_10YR | Treasury real yield 10 YR | 2.84 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
+| tips_20YR | Treasury real yield 20 YR | 3.08 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
+| tips_30YR | Treasury real yield 30 YR | 3.22 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
+| tips_5YR | Treasury real yield 5 YR | 2.69 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
+| tips_7YR | Treasury real yield 7 YR | 2.76 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
+| ust_1.5Month | Treasury par yield 1.5 Month | 4.35 | 2026-12-18 | +1.0 bp | 1 | US Treasury |
+| ust_10Yr | Treasury par yield 10 Yr | 4.98 | 2026-12-18 | -1.0 bp | 1 | US Treasury |
+| ust_1Mo | Treasury par yield 1 Mo | 4.31 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_1Yr | Treasury par yield 1 Yr | 4.74 | 2026-12-18 | +1.0 bp | 1 | US Treasury |
+| ust_20Yr | Treasury par yield 20 Yr | 5.41 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_2Mo | Treasury par yield 2 Mo | 4.44 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_2Yr | Treasury par yield 2 Yr | 4.81 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_30Yr | Treasury par yield 30 Yr | 5.37 | 2026-12-18 | -1.0 bp | 1 | US Treasury |
+| ust_3Mo | Treasury par yield 3 Mo | 4.42 | 2026-12-18 | +2.0 bp | 1 | US Treasury |
+| ust_3Yr | Treasury par yield 3 Yr | 4.82 | 2026-12-18 | +1.0 bp | 1 | US Treasury |
+| ust_4Mo | Treasury par yield 4 Mo | 4.52 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_5Yr | Treasury par yield 5 Yr | 4.82 | 2026-12-18 | +0.0 bp | 1 | US Treasury |
+| ust_6Mo | Treasury par yield 6 Mo | 4.61 | 2026-12-18 | +1.0 bp | 1 | US Treasury |
+| ust_7Yr | Treasury par yield 7 Yr | 4.88 | 2026-12-18 | -1.0 bp | 1 | US Treasury |
+| yf_000001.SS | Shanghai Composite | 3616.041992 | 2026-12-17 | -6.096924 px (-0.17%) | 2 | Yahoo Finance 000001.SS |
+| yf_AUDUSD=X | AUD/USD | 0.646245 | 2026-12-18 | +0.007035 px (+1.1%) | 2 | Yahoo Finance AUDUSD=X |
+| yf_BTC-USD | Bitcoin | 45975.449219 | 2026-12-18 | +1202.914062 px (+2.69%) | 2 | Yahoo Finance BTC-USD |
+| yf_BZ=F | Brent futures | 88.190002 | 2026-12-18 | -1.470001 px (-1.64%) | 2 | Yahoo Finance BZ=F |
+| yf_CL=F | WTI futures | 81.050003 | 2026-12-18 | -0.459999 px (-0.56%) | 2 | Yahoo Finance CL=F |
+| yf_CNH=X | USD/CNH | 6.71082 | 2026-12-18 |  | 2 | Yahoo Finance CNH=X |
+| yf_DX-Y.NYB | DXY | 106.443001 | 2026-12-18 | +0.392998 px (+0.37%) | 2 | Yahoo Finance DX-Y.NYB |
+| yf_EURUSD=X | EUR/USD | 1.067122 | 2026-12-18 | -4.6e-05 px (-0.0%) | 2 | Yahoo Finance EURUSD=X |
+| yf_GBPUSD=X | GBP/USD | 1.277009 | 2026-12-18 | +0.000961 px (+0.08%) | 2 | Yahoo Finance GBPUSD=X |
+| yf_GC=F | Gold futures | 3676.199951 | 2026-12-18 | -58.400146 px (-1.56%) | 2 | Yahoo Finance GC=F |
+| yf_HG=F | Copper futures | 5.4675 | 2026-12-18 | +0.056 px (+1.03%) | 2 | Yahoo Finance HG=F |
+| yf_INR=X | USD/INR | 92.294998 | 2026-12-18 | +0.199799 px (+0.22%) | 2 | Yahoo Finance INR=X |
+| yf_IVE | S&P 500 Value (IVE) | 232.289993 | 2026-12-18 | +3.23999 px (+1.41%) | 2 | Yahoo Finance IVE |
+| yf_IVW | S&P 500 Growth (IVW) | 128.330002 | 2026-12-18 | +1.880005 px (+1.49%) | 2 | Yahoo Finance IVW |
+| yf_IWM | IWM (small caps) | 266.809998 | 2026-12-18 | +1.889984 px (+0.71%) | 2 | Yahoo Finance IWM |
+| yf_JPY=X | USD/JPY | 161.779007 | 2026-12-18 | -0.36499 px (-0.23%) | 2 | Yahoo Finance JPY=X |
+| yf_KRE | KRE (regional banks) | 61.189999 | 2026-12-18 | -0.140003 px (-0.23%) | 2 | Yahoo Finance KRE |
+| yf_KRW=X | USD/KRW | 1343.01001 | 2026-12-18 | -10.189941 px (-0.75%) | 2 | Yahoo Finance KRW=X |
+| yf_QQQ | QQQ | 677.900024 | 2026-12-18 | +10.51001 px (+1.57%) | 2 | Yahoo Finance QQQ |
+| yf_RSP | RSP (equal-weight S&P) | 215.039993 | 2026-12-18 | +2.469986 px (+1.16%) | 2 | Yahoo Finance RSP |
+| yf_SGD=X | USD/SGD | 1.3024 | 2026-12-18 | -0.00145 px (-0.11%) | 2 | Yahoo Finance SGD=X |
+| yf_SI=F | Silver futures | 43.115002 | 2026-12-18 | -0.206997 px (-0.48%) | 2 | Yahoo Finance SI=F |
+| yf_SMH | SMH (semis) | 470.609985 | 2026-12-18 | +2.329987 px (+0.5%) | 2 | Yahoo Finance SMH |
+| yf_SPY | SPY (cap-weight S&P) | 727.390015 | 2026-12-18 | +8.25 px (+1.15%) | 2 | Yahoo Finance SPY |
+| yf_TWD=X | USD/TWD | 33.103001 | 2026-12-18 | +0.035999 px (+0.11%) | 2 | Yahoo Finance TWD=X |
+| yf_XLB | Materials (XLB) | 48.959999 | 2026-12-18 | +0.489998 px (+1.01%) | 2 | Yahoo Finance XLB |
+| yf_XLC | Comm services (XLC) | 113.989998 | 2026-12-18 | +2.869995 px (+2.58%) | 2 | Yahoo Finance XLC |
+| yf_XLE | Energy (XLE) | 60.049999 | 2026-12-18 | +1.360001 px (+2.32%) | 2 | Yahoo Finance XLE |
+| yf_XLF | Financials (XLF) | 54.91 | 2026-12-18 | +0.66 px (+1.22%) | 2 | Yahoo Finance XLF |
+| yf_XLI | Industrials (XLI) | 165.979996 | 2026-12-18 | +2.339996 px (+1.43%) | 2 | Yahoo Finance XLI |
+| yf_XLK | Tech (XLK) | 168.270004 | 2026-12-18 | +2.790009 px (+1.69%) | 2 | Yahoo Finance XLK |
+| yf_XLP | Staples (XLP) | 89.139999 | 2026-12-18 | +1.120003 px (+1.27%) | 2 | Yahoo Finance XLP |
+| yf_XLRE | Real estate (XLRE) | 44.299999 | 2026-12-18 | +0.09 px (+0.2%) | 2 | Yahoo Finance XLRE |
+| yf_XLU | Utilities (XLU) | 42.970001 | 2026-12-18 | +0.25 px (+0.59%) | 2 | Yahoo Finance XLU |
+| yf_XLV | Health care (XLV) | 178.039993 | 2026-12-18 | +0.23999 px (+0.13%) | 2 | Yahoo Finance XLV |
+| yf_XLY | Discretionary (XLY) | 117.669998 | 2026-12-18 | +2.309998 px (+2.0%) | 2 | Yahoo Finance XLY |
+| yf_^DJI | Dow Jones | 49574.628906 | 2026-12-18 | +600.839844 px (+1.23%) | 2 | Yahoo Finance ^DJI |
+| yf_^FTSE | FTSE 100 | 10684.839844 | 2026-12-18 | +88.540039 px (+0.84%) | 2 | Yahoo Finance ^FTSE |
+| yf_^FVX | UST 5-yr yield (Cboe) | 4.818 | 2026-12-18 | +0.013 px (+0.27%) | 2 | Yahoo Finance ^FVX |
+| yf_^GDAXI | DAX | 25464.880859 | 2026-12-18 | +289.371094 px (+1.15%) | 2 | Yahoo Finance ^GDAXI |
+| yf_^GSPC | S&P 500 | 7301.330078 | 2026-12-18 | +104.72998 px (+1.46%) | 2 | Yahoo Finance ^GSPC |
+| yf_^HSI | Hang Seng | 21872.669922 | 2026-12-17 | -84.140625 px (-0.38%) | 2 | Yahoo Finance ^HSI |
+| yf_^IRX | 13-week T-bill yield (Cboe) | 4.29 | 2026-12-18 | +0.01 px (+0.23%) | 2 | Yahoo Finance ^IRX |
+| yf_^IXIC | Nasdaq Composite | 24888.179688 | 2026-12-18 | +468.0 px (+1.92%) | 2 | Yahoo Finance ^IXIC |
+| yf_^KS11 | Kospi | 5153.660156 | 2026-12-17 | +113.970215 px (+2.26%) | 2 | Yahoo Finance ^KS11 |
+| yf_^N225 | Nikkei 225 | 59765.960938 | 2026-12-17 | +1732.851562 px (+2.99%) | 2 | Yahoo Finance ^N225 |
+| yf_^RUT | Russell 2000 | 2687.167725 | 2026-12-18 | +19.307617 px (+0.72%) | 2 | Yahoo Finance ^RUT |
+| yf_^STI | STI | 4687.850098 | 2026-12-17 | -66.949707 px (-1.41%) | 2 | Yahoo Finance ^STI |
+| yf_^STOXX50E | Euro Stoxx 50 | 6120.589844 | 2026-12-18 | +69.310059 px (+1.15%) | 2 | Yahoo Finance ^STOXX50E |
+| yf_^TNX | UST 10-yr yield (Cboe, x1) | 4.979 | 2026-12-18 | +0.008 px (+0.16%) | 2 | Yahoo Finance ^TNX |
+| yf_^TWII | Taiex | 38267.230469 | 2026-12-17 | +1400.710938 px (+3.8%) | 2 | Yahoo Finance ^TWII |
+| yf_^TYX | UST 30-yr yield (Cboe) | 5.372 | 2026-12-18 | +0.008 px (+0.15%) | 2 | Yahoo Finance ^TYX |
+| yf_^VIX | VIX | 17.389999 | 2026-12-18 | -2.99 px (-14.67%) | 2 | Yahoo Finance ^VIX |
 
 ## Positioning (CFTC Commitments of Traders)
 
 | Market | Holder | Net contracts | Week change | Report date |
 |---|---|---|---|---|
-| Japanese yen | leveraged funds | -20,884 | -20,240 | 2026-12-14 |
-| Euro | leveraged funds | -76,438 | +5,142 | 2026-12-14 |
-| British pound | leveraged funds | -6,549 | -13,693 | 2026-12-14 |
-| Australian dollar | leveraged funds | +15,590 | +6,862 | 2026-12-14 |
-| Canadian dollar | leveraged funds | -73,446 | -15,977 | 2026-12-14 |
-| Swiss franc | leveraged funds | -13,225 | -1,471 | 2026-12-14 |
-| New Zealand dollar | leveraged funds | -23,345 | -1,131 | 2026-12-14 |
-| Mexican peso | leveraged funds | +52,756 | -1,971 | 2026-12-14 |
-| US dollar index | leveraged funds | +2,465 | +6,245 | 2026-12-14 |
-| UST 2-yr note | leveraged funds | -1,175,088 | -51,415 | 2026-12-14 |
-| UST 10-yr note | leveraged funds | -2,583,067 | +34,318 | 2026-12-14 |
-| UST bond | leveraged funds | -136,061 | -8,867 | 2026-12-14 |
-| E-mini S&P 500 | leveraged funds | -158,377 | +70,501 | 2026-12-14 |
-| E-mini Nasdaq-100 | leveraged funds | -3,173 | -2,343 | 2026-12-14 |
-| Gold | managed money | +107,629 | +8,778 | 2026-12-14 |
-| WTI crude | managed money | -7,675 | -1,755 | 2026-12-14 |
-| Silver | managed money | -4,428 | -1,028 | 2026-12-14 |
-| Copper | managed money | +23,183 | -243 | 2026-12-14 |
+| Japanese yen | leveraged funds | -27,749 | -6,865 | 2026-12-16 |
+| Euro | leveraged funds | -79,224 | -2,786 | 2026-12-16 |
+| British pound | leveraged funds | +5,188 | +11,737 | 2026-12-16 |
+| Australian dollar | leveraged funds | +20,437 | +4,847 | 2026-12-16 |
+| Canadian dollar | leveraged funds | -57,168 | +16,278 | 2026-12-16 |
+| Swiss franc | leveraged funds | -12,750 | +475 | 2026-12-16 |
+| New Zealand dollar | leveraged funds | -21,662 | +1,683 | 2026-12-16 |
+| Mexican peso | leveraged funds | +13,509 | -39,247 | 2026-12-16 |
+| US dollar index | leveraged funds | +1,386 | -1,079 | 2026-12-16 |
+| UST 2-yr note | leveraged funds | -1,257,905 | -82,817 | 2026-12-16 |
+| UST 10-yr note | leveraged funds | -2,539,222 | +43,845 | 2026-12-16 |
+| UST bond | leveraged funds | -140,211 | -4,150 | 2026-12-16 |
+| E-mini S&P 500 | leveraged funds | -176,284 | -17,907 | 2026-12-16 |
+| E-mini Nasdaq-100 | leveraged funds | +6,566 | +9,739 | 2026-12-16 |
+| Gold | managed money | +106,910 | -719 | 2026-12-16 |
+| WTI crude | managed money | -645 | +7,030 | 2026-12-16 |
+| Silver | managed money | -3,259 | +1,169 | 2026-12-16 |
+| Copper | managed money | +21,889 | -1,294 | 2026-12-16 |
 
 ## Failed sources
 
-- none
+- FRED DGS10: HTTPError: HTTP Error 403: Forbidden
+- FRED DGS30: HTTPError: HTTP Error 403: Forbidden
+- FRED T10YIE: HTTPError: HTTP Error 403: Forbidden
+- FRED T5YIE: HTTPError: HTTP Error 403: Forbidden
+- FRED SOFR: HTTPError: HTTP Error 403: Forbidden
+- FRED BAMLH0A0HYM2: HTTPError: HTTP Error 403: Forbidden
+- FRED BAMLC0A0CM: HTTPError: HTTP Error 403: Forbidden
+- FRED DCOILWTICO: HTTPError: HTTP Error 403: Forbidden
+- FRED DTWEXBGS: HTTPError: HTTP Error 403: Forbidden
+- FRED DEXJPUS: HTTPError: HTTP Error 403: Forbidden
+- FRED DEXSIUS: HTTPError: HTTP Error 403: Forbidden
+- FRED DEXKOUS: HTTPError: HTTP Error 403: Forbidden
+- FRED DEXCHUS: HTTPError: HTTP Error 403: Forbidden
+- FRED DEXTAUS: HTTPError: HTTP Error 403: Forbidden
