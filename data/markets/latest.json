@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T22:06:47Z",
+ "generated_utc": "2026-12-18T22:46:22Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
  "positioning": [
   {
@@ -312,68 +312,6 @@
    "unit": "%",
    "value": 2.969439
   },
-  "fred_BAMLH0A3HYC": {
-   "change": -16.0,
-   "change_unit": "bp",
-   "date": "2026-12-17",
-   "label": "US CCC & lower OAS (ICE BofA)",
-   "prev": 13.7,
-   "prev_date": "2026-12-16",
-   "source": "FRED BAMLH0A3HYC",
-   "tier": 1,
-   "unit": "%",
-   "value": 13.54
-  },
-  "fred_DCOILBRENTEU": {
-   "change": -0.95,
-   "change_pct": -1.13,
-   "change_unit": "$",
-   "date": "2026-12-15",
-   "label": "Brent spot (EIA)",
-   "prev": 84.28,
-   "prev_date": "2026-12-14",
-   "source": "FRED DCOILBRENTEU",
-   "tier": 1,
-   "unit": "$",
-   "value": 83.33
-  },
-  "fred_DFII10": {
-   "change": 5.0,
-   "change_unit": "bp",
-   "date": "2026-12-17",
-   "label": "10-yr TIPS real yield",
-   "prev": 2.81,
-   "prev_date": "2026-12-16",
-   "source": "FRED DFII10",
-   "tier": 1,
-   "unit": "%",
-   "value": 2.86
-  },
-  "fred_DGS2": {
-   "change": 10.0,
-   "change_unit": "bp",
-   "date": "2026-12-17",
-   "label": "UST 2-yr",
-   "prev": 4.71,
-   "prev_date": "2026-12-16",
-   "source": "FRED DGS2",
-   "tier": 1,
-   "unit": "%",
-   "value": 4.81
-  },
-  "fred_VIXCLS": {
-   "change": -3.39,
-   "change_pct": -14.26,
-   "change_unit": "pts",
-   "date": "2026-12-17",
-   "label": "VIX",
-   "prev": 23.77,
-   "prev_date": "2026-12-16",
-   "source": "FRED VIXCLS",
-   "tier": 1,
-   "unit": "pts",
-   "value": 20.38
-  },
   "jgb_10Y": {
    "change": 8.7,
    "change_unit": "bp",
@@ -667,9 +605,9 @@
    "value": 0.646245
   },
   "yf_BTC-USD": {
-   "change": 1202.914062,
-   "change_5d_pct": -3.38,
-   "change_pct": 2.69,
+   "change": 1100.605469,
+   "change_5d_pct": -3.6,
+   "change_pct": 2.46,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Bitcoin",
@@ -678,12 +616,12 @@
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 45975.449219
+   "value": 45873.140625
   },
   "yf_BZ=F": {
-   "change": -1.470001,
-   "change_5d_pct": 4.03,
-   "change_pct": -1.64,
+   "change": -1.43,
+   "change_5d_pct": 4.08,
+   "change_pct": -1.59,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Brent futures",
@@ -692,7 +630,7 @@
    "source": "Yahoo Finance BZ=F",
    "tier": 2,
    "unit": "px",
-   "value": 88.190002
+   "value": 88.230003
   },
   "yf_CL=F": {
    "change": -0.459999,
@@ -719,7 +657,7 @@
    "value": 6.71082
   },
   "yf_DX-Y.NYB": {
-   "change": 0.392998,
+   "change": 0.390999,
    "change_5d_pct": 0.88,
    "change_pct": 0.37,
    "change_unit": "px",
@@ -730,7 +668,7 @@
    "source": "Yahoo Finance DX-Y.NYB",
    "tier": 2,
    "unit": "px",
-   "value": 106.443001
+   "value": 106.441002
   },
   "yf_EURUSD=X": {
    "change": -4.6e-05,
@@ -761,9 +699,9 @@
    "value": 1.277009
   },
   "yf_GC=F": {
-   "change": -58.400146,
-   "change_5d_pct": -1.8,
-   "change_pct": -1.56,
+   "change": -59.5,
+   "change_5d_pct": -1.83,
+   "change_pct": -1.59,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Gold futures",
@@ -772,12 +710,12 @@
    "source": "Yahoo Finance GC=F",
    "tier": 2,
    "unit": "px",
-   "value": 3676.199951
+   "value": 3675.100098
   },
   "yf_HG=F": {
-   "change": 0.056,
-   "change_5d_pct": 1.46,
-   "change_pct": 1.03,
+   "change": 0.055,
+   "change_5d_pct": 1.44,
+   "change_pct": 1.02,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Copper futures",
@@ -786,7 +724,7 @@
    "source": "Yahoo Finance HG=F",
    "tier": 2,
    "unit": "px",
-   "value": 5.4675
+   "value": 5.4665
   },
   "yf_INR=X": {
    "change": 0.199799,
@@ -873,9 +811,9 @@
    "value": 61.189999
   },
   "yf_KRW=X": {
-   "change": -10.189941,
-   "change_5d_pct": 1.29,
-   "change_pct": -0.75,
+   "change": -9.179932,
+   "change_5d_pct": 1.37,
+   "change_pct": -0.68,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "USD/KRW",
@@ -884,7 +822,7 @@
    "source": "Yahoo Finance KRW=X",
    "tier": 2,
    "unit": "px",
-   "value": 1343.01001
+   "value": 1344.02002
   },
   "yf_QQQ": {
    "change": 10.51001,
@@ -929,9 +867,9 @@
    "value": 1.3024
   },
   "yf_SI=F": {
-   "change": -0.206997,
-   "change_5d_pct": -0.41,
-   "change_pct": -0.48,
+   "change": -0.216999,
+   "change_5d_pct": -0.43,
+   "change_pct": -0.5,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Silver futures",
@@ -940,7 +878,7 @@
    "source": "Yahoo Finance SI=F",
    "tier": 2,
    "unit": "px",
-   "value": 43.115002
+   "value": 43.105
   },
   "yf_SMH": {
    "change": 2.329987,
@@ -971,9 +909,9 @@
    "value": 727.390015
   },
   "yf_TWD=X": {
-   "change": 0.035999,
-   "change_5d_pct": 0.2,
-   "change_pct": 0.11,
+   "change": 0.003998,
+   "change_5d_pct": 0.1,
+   "change_pct": 0.01,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "USD/TWD",
@@ -982,7 +920,7 @@
    "source": "Yahoo Finance TWD=X",
    "tier": 2,
    "unit": "px",
-   "value": 33.103001
+   "value": 33.070999
   },
   "yf_XLB": {
    "change": 0.489998,
@@ -1421,14 +1359,14 @@
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-27"
   },
   "FRED BAMLH0A3HYC": {
-   "items": 1,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2026-11-27"
   },
   "FRED DCOILBRENTEU": {
-   "items": 1,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-11-27"
   },
@@ -1469,8 +1407,8 @@
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-11-27"
   },
   "FRED DFII10": {
-   "items": 1,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-11-27"
   },
@@ -1481,8 +1419,8 @@
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-27"
   },
   "FRED DGS2": {
-   "items": 1,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-27"
   },
@@ -1517,8 +1455,8 @@
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2026-11-27"
   },
   "FRED VIXCLS": {
-   "items": 1,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "ok": false,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-11-27"
   },
