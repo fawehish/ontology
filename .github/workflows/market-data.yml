@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch market data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # optional; free key from fred.stlouisfed.org
         run: python scripts/fetch_markets.py
       - name: Commit data
         run: |
