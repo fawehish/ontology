@@ -18,7 +18,7 @@ def get(url, timeout=40):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
 
-def get_retry(url, tries=4, wait=8):
+def get_retry(url, tries=3, wait=6):
     """GET with backoff on throttling (403/429) and server errors."""
     for k in range(tries):
         try:
@@ -87,7 +87,11 @@ def fred_obs(sid):
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={START}"
     rows = list(csv.reader(io.StringIO(get_retry(url))))[1:]
     return [(r[0], num(r[1])) for r in rows if len(r) > 1]
+fred_fails = 0
 for i, (sid, (label, unit)) in enumerate(FRED.items()):
+    if fred_fails >= 3:  # FRED is blocking us today: don't burn the run's time limit on it
+        sources["FRED " + sid] = {"ok": False, "tier": 1, "url": "", "error": "skipped: FRED refused 3 series in a row"}
+        continue
     if i and not FRED_KEY:
         time.sleep(3)  # be polite to the public CSV link
     shown = (f"https://api.stlouisfed.org/fred/series/observations?series_id={sid}" if FRED_KEY
@@ -95,6 +99,7 @@ for i, (sid, (label, unit)) in enumerate(FRED.items()):
     def f(sid=sid, label=label, unit=unit):
         return put("fred_" + sid, label, unit, 1, "FRED " + sid, fred_obs(sid))
     record("FRED " + sid, shown, 1, f)
+    fred_fails = 0 if sources["FRED " + sid]["ok"] else fred_fails + 1
 
 # ---------- Tier 1: US Treasury daily par yield curve ----------
 def treasury(kind, prefix, label):
