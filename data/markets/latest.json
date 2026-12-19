@@ -1,188 +1,7 @@
 {
- "generated_utc": "2026-12-19T22:00:55Z",
+ "generated_utc": "2026-12-19T22:43:48Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
- "positioning": [
-  {
-   "code": "097741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Japanese yen",
-   "net": -27749,
-   "open_interest": 373225,
-   "report": "TFF futures only",
-   "week_change": -6865
-  },
-  {
-   "code": "099741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Euro",
-   "net": -79224,
-   "open_interest": 846693,
-   "report": "TFF futures only",
-   "week_change": -2786
-  },
-  {
-   "code": "096742",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "British pound",
-   "net": 5188,
-   "open_interest": 247536,
-   "report": "TFF futures only",
-   "week_change": 11737
-  },
-  {
-   "code": "232741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Australian dollar",
-   "net": 20437,
-   "open_interest": 292938,
-   "report": "TFF futures only",
-   "week_change": 4847
-  },
-  {
-   "code": "090741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Canadian dollar",
-   "net": -57168,
-   "open_interest": 299884,
-   "report": "TFF futures only",
-   "week_change": 16278
-  },
-  {
-   "code": "092741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Swiss franc",
-   "net": -12750,
-   "open_interest": 99081,
-   "report": "TFF futures only",
-   "week_change": 475
-  },
-  {
-   "code": "112741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "New Zealand dollar",
-   "net": -21662,
-   "open_interest": 132894,
-   "report": "TFF futures only",
-   "week_change": 1683
-  },
-  {
-   "code": "095741",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "Mexican peso",
-   "net": 13509,
-   "open_interest": 158479,
-   "report": "TFF futures only",
-   "week_change": -39247
-  },
-  {
-   "code": "098662",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "US dollar index",
-   "net": 1386,
-   "open_interest": 53870,
-   "report": "TFF futures only",
-   "week_change": -1079
-  },
-  {
-   "code": "042601",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "UST 2-yr note",
-   "net": -1257905,
-   "open_interest": 3991698,
-   "report": "TFF futures only",
-   "week_change": -82817
-  },
-  {
-   "code": "043602",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "UST 10-yr note",
-   "net": -2539222,
-   "open_interest": 6315217,
-   "report": "TFF futures only",
-   "week_change": 43845
-  },
-  {
-   "code": "020601",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "UST bond",
-   "net": -140211,
-   "open_interest": 1883148,
-   "report": "TFF futures only",
-   "week_change": -4150
-  },
-  {
-   "code": "13874A",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "E-mini S&P 500",
-   "net": -176284,
-   "open_interest": 2648405,
-   "report": "TFF futures only",
-   "week_change": -17907
-  },
-  {
-   "code": "209742",
-   "date": "2026-12-16",
-   "holder": "leveraged funds",
-   "market": "E-mini Nasdaq-100",
-   "net": 6566,
-   "open_interest": 327560,
-   "report": "TFF futures only",
-   "week_change": 9739
-  },
-  {
-   "code": "088691",
-   "date": "2026-12-16",
-   "holder": "managed money",
-   "market": "Gold",
-   "net": 106910,
-   "open_interest": 365321,
-   "report": "Disaggregated futures only",
-   "week_change": -719
-  },
-  {
-   "code": "067651",
-   "date": "2026-12-16",
-   "holder": "managed money",
-   "market": "WTI crude",
-   "net": -645,
-   "open_interest": 1832155,
-   "report": "Disaggregated futures only",
-   "week_change": 7030
-  },
-  {
-   "code": "084691",
-   "date": "2026-12-16",
-   "holder": "managed money",
-   "market": "Silver",
-   "net": -3259,
-   "open_interest": 112728,
-   "report": "Disaggregated futures only",
-   "week_change": 1169
-  },
-  {
-   "code": "085692",
-   "date": "2026-12-16",
-   "holder": "managed money",
-   "market": "Copper",
-   "net": 21889,
-   "open_interest": 297642,
-   "report": "Disaggregated futures only",
-   "week_change": -1294
-  }
- ],
+ "positioning": [],
  "series": {
   "ecb_EURAUD": {
    "change": -0.0083,
@@ -311,6 +130,19 @@
    "tier": 1,
    "unit": "%",
    "value": 2.969439
+  },
+  "fred_DCOILWTICO": {
+   "change": -1.46,
+   "change_pct": -1.84,
+   "change_unit": "$",
+   "date": "2026-12-15",
+   "label": "WTI spot (EIA)",
+   "prev": 79.19,
+   "prev_date": "2026-12-14",
+   "source": "FRED DCOILWTICO",
+   "tier": 1,
+   "unit": "$",
+   "value": 77.73
   },
   "jgb_10Y": {
    "change": 8.7,
@@ -605,9 +437,9 @@
    "value": 0.646245
   },
   "yf_BTC-USD": {
-   "change": 1463.183594,
-   "change_5d_pct": 3.22,
-   "change_pct": 3.2,
+   "change": 1469.121094,
+   "change_5d_pct": 3.23,
+   "change_pct": 3.21,
    "change_unit": "px",
    "date": "2026-12-19",
    "label": "Bitcoin",
@@ -616,7 +448,7 @@
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 47166.011719
+   "value": 47171.949219
   },
   "yf_BZ=F": {
    "change": 0.359993,
@@ -1317,14 +1149,14 @@
  },
  "sources": {
   "CFTC Disaggregated futures only": {
-   "items": 4,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+   "ok": false,
    "tier": 1,
    "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
   },
   "CFTC TFF futures only": {
-   "items": 14,
-   "ok": true,
+   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+   "ok": false,
    "tier": 1,
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
   },
@@ -1371,8 +1203,8 @@
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-11-28"
   },
   "FRED DCOILWTICO": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "ok": false,
+   "items": 1,
+   "ok": true,
    "tier": 1,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-11-28"
   },

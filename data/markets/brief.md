@@ -1,6 +1,6 @@
-# Market data feed · generated 2026-12-19T22:00:55Z
+# Market data feed · generated 2026-12-19T22:43:48Z
 
-Sources OK: 61/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
+Sources OK: 60/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
 | Key | Label | Value | Date | Change | Tier | Source |
 |---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Sources OK: 61/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ecb_EURUSD | EUR/USD ECB reference rate | 1.0704 | 2026-12-18 | -0.0007 USD (-0.07%) | 1 | ECB |
 | ecb_aaa_10Y | Euro area AAA govt yield 10Y (ECB) | 3.213925 | 2026-12-17 | +6.2 bp | 1 | ECB YC |
 | ecb_aaa_2Y | Euro area AAA govt yield 2Y (ECB) | 2.969439 | 2026-12-17 | +10.2 bp | 1 | ECB YC |
+| fred_DCOILWTICO | WTI spot (EIA) | 77.73 | 2026-12-15 | -1.46 $ (-1.84%) | 1 | FRED DCOILWTICO |
 | jgb_10Y | JGB 10Y (Japan MOF) | 2.701 | 2026/12/17 | +8.7 bp | 1 | Japan MOF |
 | jgb_2Y | JGB 2Y (Japan MOF) | 1.865 | 2026/12/17 | +4.3 bp | 1 | Japan MOF |
 | jgb_30Y | JGB 30Y (Japan MOF) | 3.939 | 2026/12/17 | +7.2 bp | 1 | Japan MOF |
@@ -38,7 +39,7 @@ Sources OK: 61/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_7Yr | Treasury par yield 7 Yr | 4.88 | 2026-12-18 | -1.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3619.73999 | 2026-12-18 | +3.697998 px (+0.1%) | 2 | Yahoo Finance 000001.SS |
 | yf_AUDUSD=X | AUD/USD | 0.646245 | 2026-12-19 | +0.001645 px (+0.26%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 47166.011719 | 2026-12-19 | +1463.183594 px (+3.2%) | 2 | Yahoo Finance BTC-USD |
+| yf_BTC-USD | Bitcoin | 47171.949219 | 2026-12-19 | +1469.121094 px (+3.21%) | 2 | Yahoo Finance BTC-USD |
 | yf_BZ=F | Brent futures | 90.019997 | 2026-12-18 | +0.359993 px (+0.4%) | 2 | Yahoo Finance BZ=F |
 | yf_CL=F | WTI futures | 81.25 | 2026-12-18 | -0.260002 px (-0.32%) | 2 | Yahoo Finance CL=F |
 | yf_CNH=X | USD/CNH | 6.71082 | 2026-12-18 |  | 2 | Yahoo Finance CNH=X |
@@ -94,24 +95,6 @@ Sources OK: 61/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
 | Market | Holder | Net contracts | Week change | Report date |
 |---|---|---|---|---|
-| Japanese yen | leveraged funds | -27,749 | -6,865 | 2026-12-16 |
-| Euro | leveraged funds | -79,224 | -2,786 | 2026-12-16 |
-| British pound | leveraged funds | +5,188 | +11,737 | 2026-12-16 |
-| Australian dollar | leveraged funds | +20,437 | +4,847 | 2026-12-16 |
-| Canadian dollar | leveraged funds | -57,168 | +16,278 | 2026-12-16 |
-| Swiss franc | leveraged funds | -12,750 | +475 | 2026-12-16 |
-| New Zealand dollar | leveraged funds | -21,662 | +1,683 | 2026-12-16 |
-| Mexican peso | leveraged funds | +13,509 | -39,247 | 2026-12-16 |
-| US dollar index | leveraged funds | +1,386 | -1,079 | 2026-12-16 |
-| UST 2-yr note | leveraged funds | -1,257,905 | -82,817 | 2026-12-16 |
-| UST 10-yr note | leveraged funds | -2,539,222 | +43,845 | 2026-12-16 |
-| UST bond | leveraged funds | -140,211 | -4,150 | 2026-12-16 |
-| E-mini S&P 500 | leveraged funds | -176,284 | -17,907 | 2026-12-16 |
-| E-mini Nasdaq-100 | leveraged funds | +6,566 | +9,739 | 2026-12-16 |
-| Gold | managed money | +106,910 | -719 | 2026-12-16 |
-| WTI crude | managed money | -645 | +7,030 | 2026-12-16 |
-| Silver | managed money | -3,259 | +1,169 | 2026-12-16 |
-| Copper | managed money | +21,889 | -1,294 | 2026-12-16 |
 
 ## Failed sources
 
@@ -127,10 +110,11 @@ Sources OK: 61/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 - FRED BAMLH0A3HYC: HTTPError: HTTP Error 403: Forbidden
 - FRED VIXCLS: HTTPError: HTTP Error 403: Forbidden
 - FRED DCOILBRENTEU: HTTPError: HTTP Error 403: Forbidden
-- FRED DCOILWTICO: HTTPError: HTTP Error 403: Forbidden
 - FRED DTWEXBGS: HTTPError: HTTP Error 403: Forbidden
 - FRED DEXJPUS: HTTPError: HTTP Error 403: Forbidden
 - FRED DEXSIUS: HTTPError: HTTP Error 403: Forbidden
 - FRED DEXKOUS: HTTPError: HTTP Error 403: Forbidden
 - FRED DEXCHUS: HTTPError: HTTP Error 403: Forbidden
 - FRED DEXTAUS: HTTPError: HTTP Error 403: Forbidden
+- CFTC TFF futures only: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- CFTC Disaggregated futures only: HTTPError: HTTP Error 503: Service Temporarily Unavailable
