@@ -1,8 +1,226 @@
 {
- "generated_utc": "2026-12-19T22:43:48Z",
+ "generated_utc": "2026-12-20T13:11:48Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
- "positioning": [],
+ "positioning": [
+  {
+   "code": "097741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Japanese yen",
+   "net": -27749,
+   "open_interest": 373225,
+   "report": "TFF futures only",
+   "week_change": -6865
+  },
+  {
+   "code": "099741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Euro",
+   "net": -79224,
+   "open_interest": 846693,
+   "report": "TFF futures only",
+   "week_change": -2786
+  },
+  {
+   "code": "096742",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "British pound",
+   "net": 5188,
+   "open_interest": 247536,
+   "report": "TFF futures only",
+   "week_change": 11737
+  },
+  {
+   "code": "232741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Australian dollar",
+   "net": 20437,
+   "open_interest": 292938,
+   "report": "TFF futures only",
+   "week_change": 4847
+  },
+  {
+   "code": "090741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Canadian dollar",
+   "net": -57168,
+   "open_interest": 299884,
+   "report": "TFF futures only",
+   "week_change": 16278
+  },
+  {
+   "code": "092741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Swiss franc",
+   "net": -12750,
+   "open_interest": 99081,
+   "report": "TFF futures only",
+   "week_change": 475
+  },
+  {
+   "code": "112741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "New Zealand dollar",
+   "net": -21662,
+   "open_interest": 132894,
+   "report": "TFF futures only",
+   "week_change": 1683
+  },
+  {
+   "code": "095741",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "Mexican peso",
+   "net": 13509,
+   "open_interest": 158479,
+   "report": "TFF futures only",
+   "week_change": -39247
+  },
+  {
+   "code": "098662",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "US dollar index",
+   "net": 1386,
+   "open_interest": 53870,
+   "report": "TFF futures only",
+   "week_change": -1079
+  },
+  {
+   "code": "042601",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "UST 2-yr note",
+   "net": -1257905,
+   "open_interest": 3991698,
+   "report": "TFF futures only",
+   "week_change": -82817
+  },
+  {
+   "code": "043602",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "UST 10-yr note",
+   "net": -2539222,
+   "open_interest": 6315217,
+   "report": "TFF futures only",
+   "week_change": 43845
+  },
+  {
+   "code": "020601",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "UST bond",
+   "net": -140211,
+   "open_interest": 1883148,
+   "report": "TFF futures only",
+   "week_change": -4150
+  },
+  {
+   "code": "13874A",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "E-mini S&P 500",
+   "net": -176284,
+   "open_interest": 2648405,
+   "report": "TFF futures only",
+   "week_change": -17907
+  },
+  {
+   "code": "209742",
+   "date": "2026-12-16",
+   "holder": "leveraged funds",
+   "market": "E-mini Nasdaq-100",
+   "net": 6566,
+   "open_interest": 327560,
+   "report": "TFF futures only",
+   "week_change": 9739
+  },
+  {
+   "code": "088691",
+   "date": "2026-12-16",
+   "holder": "managed money",
+   "market": "Gold",
+   "net": 106910,
+   "open_interest": 365321,
+   "report": "Disaggregated futures only",
+   "week_change": -719
+  },
+  {
+   "code": "067651",
+   "date": "2026-12-16",
+   "holder": "managed money",
+   "market": "WTI crude",
+   "net": -645,
+   "open_interest": 1832155,
+   "report": "Disaggregated futures only",
+   "week_change": 7030
+  },
+  {
+   "code": "084691",
+   "date": "2026-12-16",
+   "holder": "managed money",
+   "market": "Silver",
+   "net": -3259,
+   "open_interest": 112728,
+   "report": "Disaggregated futures only",
+   "week_change": 1169
+  },
+  {
+   "code": "085692",
+   "date": "2026-12-16",
+   "holder": "managed money",
+   "market": "Copper",
+   "net": 21889,
+   "open_interest": 297642,
+   "report": "Disaggregated futures only",
+   "week_change": -1294
+  }
+ ],
  "series": {
+  "be_10Y": {
+   "change": 1.0,
+   "change_unit": "bp",
+   "date": "2026-12-18",
+   "label": "10Y breakeven inflation (Treasury nominal minus real)",
+   "prev": 2.13,
+   "prev_date": "2026-12-17",
+   "source": "US Treasury (derived)",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.14
+  },
+  "be_5Y": {
+   "change": 2.0,
+   "change_unit": "bp",
+   "date": "2026-12-18",
+   "label": "5Y breakeven inflation (Treasury nominal minus real)",
+   "prev": 2.11,
+   "prev_date": "2026-12-17",
+   "source": "US Treasury (derived)",
+   "tier": 1,
+   "unit": "%",
+   "value": 2.13
+  },
+  "cboe_VIX": {
+   "change": -2.99,
+   "change_pct": -14.67,
+   "change_unit": "pts",
+   "date": "2026-12-18",
+   "label": "VIX (Cboe official close)",
+   "prev": 20.38,
+   "prev_date": "2026-12-17",
+   "source": "Cboe",
+   "tier": 1,
+   "unit": "pts",
+   "value": 17.39
+  },
   "ecb_EURAUD": {
    "change": -0.0083,
    "change_pct": -0.5,
@@ -131,19 +349,6 @@
    "unit": "%",
    "value": 2.969439
   },
-  "fred_DCOILWTICO": {
-   "change": -1.46,
-   "change_pct": -1.84,
-   "change_unit": "$",
-   "date": "2026-12-15",
-   "label": "WTI spot (EIA)",
-   "prev": 79.19,
-   "prev_date": "2026-12-14",
-   "source": "FRED DCOILWTICO",
-   "tier": 1,
-   "unit": "$",
-   "value": 77.73
-  },
   "jgb_10Y": {
    "change": 8.7,
    "change_unit": "bp",
@@ -179,6 +384,18 @@
    "tier": 1,
    "unit": "%",
    "value": 3.939
+  },
+  "nyfed_SOFR": {
+   "change": -1.0,
+   "change_unit": "bp",
+   "date": "2026-12-17",
+   "label": "SOFR (New York Fed)",
+   "prev": 4.18,
+   "prev_date": "2026-12-16",
+   "source": "New York Fed",
+   "tier": 1,
+   "unit": "%",
+   "value": 4.17
   },
   "tips_10YR": {
    "change": -2.0,
@@ -427,7 +644,7 @@
    "change_5d_pct": -0.93,
    "change_pct": 0.26,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "AUD/USD",
    "prev": 0.6446,
    "prev_date": "2026-12-18",
@@ -437,23 +654,23 @@
    "value": 0.646245
   },
   "yf_BTC-USD": {
-   "change": 1469.121094,
-   "change_5d_pct": 3.23,
-   "change_pct": 3.21,
+   "change": -5.578125,
+   "change_5d_pct": 6.35,
+   "change_pct": -0.01,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "Bitcoin",
-   "prev": 45702.828125,
-   "prev_date": "2026-12-18",
+   "prev": 47046.839844,
+   "prev_date": "2026-12-19",
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 47171.949219
+   "value": 47041.261719
   },
   "yf_BZ=F": {
-   "change": 0.359993,
-   "change_5d_pct": 6.19,
-   "change_pct": 0.4,
+   "change": -1.860001,
+   "change_5d_pct": 3.57,
+   "change_pct": -2.07,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Brent futures",
@@ -462,12 +679,12 @@
    "source": "Yahoo Finance BZ=F",
    "tier": 2,
    "unit": "px",
-   "value": 90.019997
+   "value": 87.800003
   },
   "yf_CL=F": {
-   "change": -0.260002,
-   "change_5d_pct": 5.25,
-   "change_pct": -0.32,
+   "change": -0.82,
+   "change_5d_pct": 4.52,
+   "change_pct": -1.01,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "WTI futures",
@@ -476,7 +693,7 @@
    "source": "Yahoo Finance CL=F",
    "tier": 2,
    "unit": "px",
-   "value": 81.25
+   "value": 80.690002
   },
   "yf_CNH=X": {
    "date": "2026-12-18",
@@ -545,9 +762,9 @@
    "value": 3677.899902
   },
   "yf_HG=F": {
-   "change": -0.0285,
-   "change_5d_pct": -0.11,
-   "change_pct": -0.53,
+   "change": 0.0385,
+   "change_5d_pct": 1.13,
+   "change_pct": 0.71,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Copper futures",
@@ -556,14 +773,14 @@
    "source": "Yahoo Finance HG=F",
    "tier": 2,
    "unit": "px",
-   "value": 5.383
+   "value": 5.45
   },
   "yf_INR=X": {
    "change": 0.0149,
    "change_5d_pct": -0.08,
    "change_pct": 0.02,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "USD/INR",
    "prev": 92.295097,
    "prev_date": "2026-12-18",
@@ -647,7 +864,7 @@
    "change_5d_pct": 1.79,
    "change_pct": 0.61,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "USD/KRW",
    "prev": 1338.800049,
    "prev_date": "2026-12-18",
@@ -689,7 +906,7 @@
    "change_5d_pct": 0.45,
    "change_pct": 0.12,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "USD/SGD",
    "prev": 1.3008,
    "prev_date": "2026-12-18",
@@ -699,9 +916,9 @@
    "value": 1.3024
   },
   "yf_SI=F": {
-   "change": -0.576,
-   "change_5d_pct": -1.26,
-   "change_pct": -1.33,
+   "change": -0.182999,
+   "change_5d_pct": -0.35,
+   "change_pct": -0.42,
    "change_unit": "px",
    "date": "2026-12-18",
    "label": "Silver futures",
@@ -710,7 +927,7 @@
    "source": "Yahoo Finance SI=F",
    "tier": 2,
    "unit": "px",
-   "value": 42.745998
+   "value": 43.139
   },
   "yf_SMH": {
    "change": 2.329987,
@@ -1148,17 +1365,29 @@
   }
  },
  "sources": {
+  "Breakevens from Treasury": {
+   "items": 2,
+   "ok": true,
+   "tier": 1,
+   "url": "derived"
+  },
   "CFTC Disaggregated futures only": {
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-   "ok": false,
+   "items": 4,
+   "ok": true,
    "tier": 1,
    "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json"
   },
   "CFTC TFF futures only": {
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-   "ok": false,
+   "items": 14,
+   "ok": true,
    "tier": 1,
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
+  },
+  "Cboe VIX": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
   },
   "ECB reference rates": {
    "items": 8,
@@ -1179,124 +1408,130 @@
    "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?lastNObservations=5&format=csvdata"
   },
   "FRED BAMLC0A0CM": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-11-28"
+   "url": ""
   },
   "FRED BAMLH0A0HYM2": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-28"
+   "url": ""
   },
   "FRED BAMLH0A3HYC": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DCOILBRENTEU": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DCOILWTICO": {
-   "items": 1,
-   "ok": true,
+   "error": "skipped: FRED refused 3 series in a row",
+   "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DEXCHUS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DEXJPUS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DEXKOUS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DEXSIUS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSIUS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DEXTAUS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DFII10": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-11-28"
+   "url": ""
   },
   "FRED DGS10": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-28"
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
   },
   "FRED DGS2": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-11-28"
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2"
   },
   "FRED DGS30": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2026-11-28"
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30"
   },
   "FRED DTWEXBGS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-11-28"
+   "url": ""
   },
   "FRED SOFR": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2026-11-28"
+   "url": ""
   },
   "FRED T10YIE": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-11-28"
+   "url": ""
   },
   "FRED T5YIE": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2026-11-28"
+   "url": ""
   },
   "FRED VIXCLS": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "skipped: FRED refused 3 series in a row",
    "ok": false,
    "tier": 1,
-   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-11-28"
+   "url": ""
   },
   "Japan MOF JGB": {
    "items": 3,
    "ok": true,
    "tier": 1,
    "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+  },
+  "New York Fed SOFR": {
+   "items": 1,
+   "ok": true,
+   "tier": 1,
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json"
   },
   "US Treasury daily_treasury_real_yield_curve": {
    "items": 5,

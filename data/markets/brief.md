@@ -1,9 +1,12 @@
-# Market data feed · generated 2026-12-19T22:43:48Z
+# Market data feed · generated 2026-12-20T13:11:48Z
 
-Sources OK: 60/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
+Sources OK: 64/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
 | Key | Label | Value | Date | Change | Tier | Source |
 |---|---|---|---|---|---|---|
+| be_10Y | 10Y breakeven inflation (Treasury nominal minus real) | 2.14 | 2026-12-18 | +1.0 bp | 1 | US Treasury (derived) |
+| be_5Y | 5Y breakeven inflation (Treasury nominal minus real) | 2.13 | 2026-12-18 | +2.0 bp | 1 | US Treasury (derived) |
+| cboe_VIX | VIX (Cboe official close) | 17.39 | 2026-12-18 | -2.99 pts (-14.67%) | 1 | Cboe |
 | ecb_EURAUD | EUR/AUD ECB reference rate | 1.6548 | 2026-12-18 | -0.0083 AUD (-0.5%) | 1 | ECB |
 | ecb_EURCHF | EUR/CHF ECB reference rate | 0.9293 | 2026-12-18 | -0.0009 CHF (-0.1%) | 1 | ECB |
 | ecb_EURCNY | EUR/CNY ECB reference rate | 7.1757 | 2026-12-18 | -0.0061 CNY (-0.08%) | 1 | ECB |
@@ -14,10 +17,10 @@ Sources OK: 60/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ecb_EURUSD | EUR/USD ECB reference rate | 1.0704 | 2026-12-18 | -0.0007 USD (-0.07%) | 1 | ECB |
 | ecb_aaa_10Y | Euro area AAA govt yield 10Y (ECB) | 3.213925 | 2026-12-17 | +6.2 bp | 1 | ECB YC |
 | ecb_aaa_2Y | Euro area AAA govt yield 2Y (ECB) | 2.969439 | 2026-12-17 | +10.2 bp | 1 | ECB YC |
-| fred_DCOILWTICO | WTI spot (EIA) | 77.73 | 2026-12-15 | -1.46 $ (-1.84%) | 1 | FRED DCOILWTICO |
 | jgb_10Y | JGB 10Y (Japan MOF) | 2.701 | 2026/12/17 | +8.7 bp | 1 | Japan MOF |
 | jgb_2Y | JGB 2Y (Japan MOF) | 1.865 | 2026/12/17 | +4.3 bp | 1 | Japan MOF |
 | jgb_30Y | JGB 30Y (Japan MOF) | 3.939 | 2026/12/17 | +7.2 bp | 1 | Japan MOF |
+| nyfed_SOFR | SOFR (New York Fed) | 4.17 | 2026-12-17 | -1.0 bp | 1 | New York Fed |
 | tips_10YR | Treasury real yield 10 YR | 2.84 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
 | tips_20YR | Treasury real yield 20 YR | 3.08 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
 | tips_30YR | Treasury real yield 30 YR | 3.22 | 2026-12-18 | -2.0 bp | 1 | US Treasury |
@@ -38,27 +41,27 @@ Sources OK: 60/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_6Mo | Treasury par yield 6 Mo | 4.61 | 2026-12-18 | +1.0 bp | 1 | US Treasury |
 | ust_7Yr | Treasury par yield 7 Yr | 4.88 | 2026-12-18 | -1.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3619.73999 | 2026-12-18 | +3.697998 px (+0.1%) | 2 | Yahoo Finance 000001.SS |
-| yf_AUDUSD=X | AUD/USD | 0.646245 | 2026-12-19 | +0.001645 px (+0.26%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 47171.949219 | 2026-12-19 | +1469.121094 px (+3.21%) | 2 | Yahoo Finance BTC-USD |
-| yf_BZ=F | Brent futures | 90.019997 | 2026-12-18 | +0.359993 px (+0.4%) | 2 | Yahoo Finance BZ=F |
-| yf_CL=F | WTI futures | 81.25 | 2026-12-18 | -0.260002 px (-0.32%) | 2 | Yahoo Finance CL=F |
+| yf_AUDUSD=X | AUD/USD | 0.646245 | 2026-12-20 | +0.001645 px (+0.26%) | 2 | Yahoo Finance AUDUSD=X |
+| yf_BTC-USD | Bitcoin | 47041.261719 | 2026-12-20 | -5.578125 px (-0.01%) | 2 | Yahoo Finance BTC-USD |
+| yf_BZ=F | Brent futures | 87.800003 | 2026-12-18 | -1.860001 px (-2.07%) | 2 | Yahoo Finance BZ=F |
+| yf_CL=F | WTI futures | 80.690002 | 2026-12-18 | -0.82 px (-1.01%) | 2 | Yahoo Finance CL=F |
 | yf_CNH=X | USD/CNH | 6.71082 | 2026-12-18 |  | 2 | Yahoo Finance CNH=X |
 | yf_DX-Y.NYB | DXY | 106.290001 | 2026-12-18 | +0.239998 px (+0.23%) | 2 | Yahoo Finance DX-Y.NYB |
 | yf_EURUSD=X | EUR/USD | 1.066894 | 2026-12-19 | -0.006171 px (-0.58%) | 2 | Yahoo Finance EURUSD=X |
 | yf_GBPUSD=X | GBP/USD | 1.277205 | 2026-12-19 | -0.002026 px (-0.16%) | 2 | Yahoo Finance GBPUSD=X |
 | yf_GC=F | Gold futures | 3677.899902 | 2026-12-18 | -56.700195 px (-1.52%) | 2 | Yahoo Finance GC=F |
-| yf_HG=F | Copper futures | 5.383 | 2026-12-18 | -0.0285 px (-0.53%) | 2 | Yahoo Finance HG=F |
-| yf_INR=X | USD/INR | 92.309998 | 2026-12-19 | +0.0149 px (+0.02%) | 2 | Yahoo Finance INR=X |
+| yf_HG=F | Copper futures | 5.45 | 2026-12-18 | +0.0385 px (+0.71%) | 2 | Yahoo Finance HG=F |
+| yf_INR=X | USD/INR | 92.309998 | 2026-12-20 | +0.0149 px (+0.02%) | 2 | Yahoo Finance INR=X |
 | yf_IVE | S&P 500 Value (IVE) | 232.289993 | 2026-12-18 | +3.23999 px (+1.41%) | 2 | Yahoo Finance IVE |
 | yf_IVW | S&P 500 Growth (IVW) | 128.330002 | 2026-12-18 | +1.880005 px (+1.49%) | 2 | Yahoo Finance IVW |
 | yf_IWM | IWM (small caps) | 266.809998 | 2026-12-18 | +1.889984 px (+0.71%) | 2 | Yahoo Finance IWM |
 | yf_JPY=X | USD/JPY | 161.496002 | 2026-12-18 | -0.647995 px (-0.4%) | 2 | Yahoo Finance JPY=X |
 | yf_KRE | KRE (regional banks) | 61.189999 | 2026-12-18 | -0.140003 px (-0.23%) | 2 | Yahoo Finance KRE |
-| yf_KRW=X | USD/KRW | 1347.0 | 2026-12-19 | +8.199951 px (+0.61%) | 2 | Yahoo Finance KRW=X |
+| yf_KRW=X | USD/KRW | 1347.0 | 2026-12-20 | +8.199951 px (+0.61%) | 2 | Yahoo Finance KRW=X |
 | yf_QQQ | QQQ | 677.900024 | 2026-12-18 | +10.51001 px (+1.57%) | 2 | Yahoo Finance QQQ |
 | yf_RSP | RSP (equal-weight S&P) | 215.039993 | 2026-12-18 | +2.469986 px (+1.16%) | 2 | Yahoo Finance RSP |
-| yf_SGD=X | USD/SGD | 1.3024 | 2026-12-19 | +0.0016 px (+0.12%) | 2 | Yahoo Finance SGD=X |
-| yf_SI=F | Silver futures | 42.745998 | 2026-12-18 | -0.576 px (-1.33%) | 2 | Yahoo Finance SI=F |
+| yf_SGD=X | USD/SGD | 1.3024 | 2026-12-20 | +0.0016 px (+0.12%) | 2 | Yahoo Finance SGD=X |
+| yf_SI=F | Silver futures | 43.139 | 2026-12-18 | -0.182999 px (-0.42%) | 2 | Yahoo Finance SI=F |
 | yf_SMH | SMH (semis) | 470.609985 | 2026-12-18 | +2.329987 px (+0.5%) | 2 | Yahoo Finance SMH |
 | yf_SPY | SPY (cap-weight S&P) | 727.390015 | 2026-12-18 | +8.25 px (+1.15%) | 2 | Yahoo Finance SPY |
 | yf_TWD=X | USD/TWD | 33.070999 | 2026-12-19 | -0.027901 px (-0.08%) | 2 | Yahoo Finance TWD=X |
@@ -95,26 +98,43 @@ Sources OK: 60/80. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
 | Market | Holder | Net contracts | Week change | Report date |
 |---|---|---|---|---|
+| Japanese yen | leveraged funds | -27,749 | -6,865 | 2026-12-16 |
+| Euro | leveraged funds | -79,224 | -2,786 | 2026-12-16 |
+| British pound | leveraged funds | +5,188 | +11,737 | 2026-12-16 |
+| Australian dollar | leveraged funds | +20,437 | +4,847 | 2026-12-16 |
+| Canadian dollar | leveraged funds | -57,168 | +16,278 | 2026-12-16 |
+| Swiss franc | leveraged funds | -12,750 | +475 | 2026-12-16 |
+| New Zealand dollar | leveraged funds | -21,662 | +1,683 | 2026-12-16 |
+| Mexican peso | leveraged funds | +13,509 | -39,247 | 2026-12-16 |
+| US dollar index | leveraged funds | +1,386 | -1,079 | 2026-12-16 |
+| UST 2-yr note | leveraged funds | -1,257,905 | -82,817 | 2026-12-16 |
+| UST 10-yr note | leveraged funds | -2,539,222 | +43,845 | 2026-12-16 |
+| UST bond | leveraged funds | -140,211 | -4,150 | 2026-12-16 |
+| E-mini S&P 500 | leveraged funds | -176,284 | -17,907 | 2026-12-16 |
+| E-mini Nasdaq-100 | leveraged funds | +6,566 | +9,739 | 2026-12-16 |
+| Gold | managed money | +106,910 | -719 | 2026-12-16 |
+| WTI crude | managed money | -645 | +7,030 | 2026-12-16 |
+| Silver | managed money | -3,259 | +1,169 | 2026-12-16 |
+| Copper | managed money | +21,889 | -1,294 | 2026-12-16 |
 
 ## Failed sources
 
 - FRED DGS2: HTTPError: HTTP Error 403: Forbidden
 - FRED DGS10: HTTPError: HTTP Error 403: Forbidden
 - FRED DGS30: HTTPError: HTTP Error 403: Forbidden
-- FRED DFII10: HTTPError: HTTP Error 403: Forbidden
-- FRED T10YIE: HTTPError: HTTP Error 403: Forbidden
-- FRED T5YIE: HTTPError: HTTP Error 403: Forbidden
-- FRED SOFR: HTTPError: HTTP Error 403: Forbidden
-- FRED BAMLH0A0HYM2: HTTPError: HTTP Error 403: Forbidden
-- FRED BAMLC0A0CM: HTTPError: HTTP Error 403: Forbidden
-- FRED BAMLH0A3HYC: HTTPError: HTTP Error 403: Forbidden
-- FRED VIXCLS: HTTPError: HTTP Error 403: Forbidden
-- FRED DCOILBRENTEU: HTTPError: HTTP Error 403: Forbidden
-- FRED DTWEXBGS: HTTPError: HTTP Error 403: Forbidden
-- FRED DEXJPUS: HTTPError: HTTP Error 403: Forbidden
-- FRED DEXSIUS: HTTPError: HTTP Error 403: Forbidden
-- FRED DEXKOUS: HTTPError: HTTP Error 403: Forbidden
-- FRED DEXCHUS: HTTPError: HTTP Error 403: Forbidden
-- FRED DEXTAUS: HTTPError: HTTP Error 403: Forbidden
-- CFTC TFF futures only: HTTPError: HTTP Error 503: Service Temporarily Unavailable
-- CFTC Disaggregated futures only: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- FRED DFII10: skipped: FRED refused 3 series in a row
+- FRED T10YIE: skipped: FRED refused 3 series in a row
+- FRED T5YIE: skipped: FRED refused 3 series in a row
+- FRED SOFR: skipped: FRED refused 3 series in a row
+- FRED BAMLH0A0HYM2: skipped: FRED refused 3 series in a row
+- FRED BAMLC0A0CM: skipped: FRED refused 3 series in a row
+- FRED BAMLH0A3HYC: skipped: FRED refused 3 series in a row
+- FRED VIXCLS: skipped: FRED refused 3 series in a row
+- FRED DCOILBRENTEU: skipped: FRED refused 3 series in a row
+- FRED DCOILWTICO: skipped: FRED refused 3 series in a row
+- FRED DTWEXBGS: skipped: FRED refused 3 series in a row
+- FRED DEXJPUS: skipped: FRED refused 3 series in a row
+- FRED DEXSIUS: skipped: FRED refused 3 series in a row
+- FRED DEXKOUS: skipped: FRED refused 3 series in a row
+- FRED DEXCHUS: skipped: FRED refused 3 series in a row
+- FRED DEXTAUS: skipped: FRED refused 3 series in a row
