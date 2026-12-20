@@ -5,7 +5,7 @@ Pulls closes from primary sources (tier 1) and a broad exchange-data fallback (t
 and writes data/markets/latest.json, data/markets/brief.md and a dated history copy.
 Standard library only. Every source records ok/error so gaps are visible, never silent.
 """
-import csv, io, json, os, sys, datetime as dt, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import csv, io, json, os, sys, time, datetime as dt, urllib.request, urllib.error, urllib.parse, xml.etree.ElementTree as ET
 
 UA = {"User-Agent": "Mozilla/5.0 (fawehish-ontology data feed; github.com/fawehish/ontology)"}
 TODAY = dt.datetime.utcnow().date()
@@ -17,6 +17,19 @@ def get(url, timeout=40):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
+
+def get_retry(url, tries=3, wait=6):
+    """GET with backoff on throttling (403/429) and server errors."""
+    for k in range(tries):
+        try:
+            return get(url)
+        except urllib.error.HTTPError as e:
+            if k == tries - 1 or e.code not in (403, 429, 500, 502, 503, 504):
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if k == tries - 1:
+                raise
+        time.sleep(wait * (k + 1))
 
 def record(name, url, tier, fn):
     try:
@@ -51,6 +64,10 @@ def num(x):
         return None
 
 # ---------- Tier 1: FRED (St Louis Fed) ----------
+# FRED throttles its public CSV link for automated clients (403s from 2026-12-18). Preferred route is the
+# official API with a free key in the FRED_API_KEY secret; without one we fall back to the CSV link,
+# spaced out and retried. Most series also have a no-FRED backup further down.
+FRED_KEY = os.environ.get("FRED_API_KEY", "").strip()
 FRED = {
     "DGS2": ("UST 2-yr", "%"), "DGS10": ("UST 10-yr", "%"), "DGS30": ("UST 30-yr", "%"),
     "DFII10": ("10-yr TIPS real yield", "%"), "T10YIE": ("10-yr breakeven inflation", "%"),
@@ -62,12 +79,27 @@ FRED = {
     "DEXSIUS": ("USD/SGD (Fed H.10)", "SGD"), "DEXKOUS": ("USD/KRW (Fed H.10)", "KRW"),
     "DEXCHUS": ("USD/CNY (Fed H.10)", "CNY"), "DEXTAUS": ("USD/TWD (Fed H.10)", "TWD"),
 }
-for sid, (label, unit) in FRED.items():
+def fred_obs(sid):
+    if FRED_KEY:
+        url = ("https://api.stlouisfed.org/fred/series/observations?" + urllib.parse.urlencode(
+            {"series_id": sid, "api_key": FRED_KEY, "file_type": "json", "observation_start": START}))
+        return [(o["date"], num(o["value"])) for o in json.loads(get_retry(url))["observations"]]
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={START}"
-    def f(sid=sid, label=label, unit=unit, url=url):
-        rows = list(csv.reader(io.StringIO(get(url))))[1:]
-        return put("fred_" + sid, label, unit, 1, "FRED " + sid, [(r[0], num(r[1])) for r in rows if len(r) > 1])
-    record("FRED " + sid, url, 1, f)
+    rows = list(csv.reader(io.StringIO(get_retry(url))))[1:]
+    return [(r[0], num(r[1])) for r in rows if len(r) > 1]
+fred_fails = 0
+for i, (sid, (label, unit)) in enumerate(FRED.items()):
+    if fred_fails >= 3:  # FRED is blocking us today: don't burn the run's time limit on it
+        sources["FRED " + sid] = {"ok": False, "tier": 1, "url": "", "error": "skipped: FRED refused 3 series in a row"}
+        continue
+    if i and not FRED_KEY:
+        time.sleep(3)  # be polite to the public CSV link
+    shown = (f"https://api.stlouisfed.org/fred/series/observations?series_id={sid}" if FRED_KEY
+             else f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}")  # never record the key
+    def f(sid=sid, label=label, unit=unit):
+        return put("fred_" + sid, label, unit, 1, "FRED " + sid, fred_obs(sid))
+    record("FRED " + sid, shown, 1, f)
+    fred_fails = 0 if sources["FRED " + sid]["ok"] else fred_fails + 1
 
 # ---------- Tier 1: US Treasury daily par yield curve ----------
 def treasury(kind, prefix, label):
@@ -86,6 +118,39 @@ def treasury(kind, prefix, label):
     record("US Treasury " + kind, url, 1, f)
 treasury("daily_treasury_yield_curve", "ust", "Treasury par yield")
 treasury("daily_treasury_real_yield_curve", "tips", "Treasury real yield")
+
+# ---------- Backups that do not depend on FRED ----------
+# Breakeven inflation = nominal minus real Treasury yield (the same arithmetic FRED uses for T5YIE/T10YIE).
+def breakevens():
+    n = 0
+    for tenor, nom, real in (("5Y", "ust_5Yr", "tips_5YR"), ("10Y", "ust_10Yr", "tips_10YR")):
+        a, b = series.get(nom), series.get(real)
+        if not a or not b or a["date"] != b["date"]:
+            continue
+        obs = [(a["date"], a["value"] - b["value"])]
+        if a.get("prev") is not None and b.get("prev") is not None and a["prev_date"] == b["prev_date"]:
+            obs.insert(0, (a["prev_date"], a["prev"] - b["prev"]))
+        n += put("be_" + tenor, f"{tenor} breakeven inflation (Treasury nominal minus real)", "%", 1, "US Treasury (derived)", obs)
+    if not n:
+        raise ValueError("Treasury nominal/real curves missing or dates differ")
+    return n
+record("Breakevens from Treasury", "derived", 1, breakevens)
+
+# SOFR straight from its publisher, the New York Fed.
+url = "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json"
+def nyfed_sofr():
+    rows = json.loads(get_retry(url))["refRates"]
+    rows.sort(key=lambda r: r["effectiveDate"])
+    return put("nyfed_SOFR", "SOFR (New York Fed)", "%", 1, "New York Fed", [(r["effectiveDate"], num(r["percentRate"])) for r in rows])
+record("New York Fed SOFR", url, 1, nyfed_sofr)
+
+# VIX official close from Cboe, which calculates it.
+url = "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+def cboe_vix():
+    rows = list(csv.DictReader(io.StringIO(get_retry(url))))[-5:]
+    return put("cboe_VIX", "VIX (Cboe official close)", "pts", 1, "Cboe",
+               [(dt.datetime.strptime(r["DATE"], "%m/%d/%Y").date().isoformat(), num(r["CLOSE"])) for r in rows])
+record("Cboe VIX", url, 1, cboe_vix)
 
 # ---------- Tier 1: ECB euro reference rates ----------
 url = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
