@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T13:11:48Z",
+ "generated_utc": "2026-12-20T22:17:49Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
  "positioning": [
   {
@@ -640,9 +640,9 @@
    "value": 3619.73999
   },
   "yf_AUDUSD=X": {
-   "change": 0.001645,
-   "change_5d_pct": -0.93,
-   "change_pct": 0.26,
+   "change": 0.001353,
+   "change_5d_pct": -0.98,
+   "change_pct": 0.21,
    "change_unit": "px",
    "date": "2026-12-20",
    "label": "AUD/USD",
@@ -651,12 +651,12 @@
    "source": "Yahoo Finance AUDUSD=X",
    "tier": 2,
    "unit": "px",
-   "value": 0.646245
+   "value": 0.645953
   },
   "yf_BTC-USD": {
-   "change": -5.578125,
-   "change_5d_pct": 6.35,
-   "change_pct": -0.01,
+   "change": -672.289062,
+   "change_5d_pct": 4.84,
+   "change_pct": -1.43,
    "change_unit": "px",
    "date": "2026-12-20",
    "label": "Bitcoin",
@@ -665,7 +665,7 @@
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 47041.261719
+   "value": 46374.550781
   },
   "yf_BZ=F": {
    "change": -1.860001,
@@ -696,56 +696,56 @@
    "value": 80.690002
   },
   "yf_CNH=X": {
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "label": "USD/CNH",
    "prev": null,
    "prev_date": null,
    "source": "Yahoo Finance CNH=X",
    "tier": 2,
    "unit": "px",
-   "value": 6.71082
+   "value": 6.7103
   },
   "yf_DX-Y.NYB": {
-   "change": 0.239998,
-   "change_5d_pct": 0.74,
-   "change_pct": 0.23,
+   "change": 0.151001,
+   "change_5d_pct": 0.49,
+   "change_pct": 0.14,
    "change_unit": "px",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "label": "DXY",
-   "prev": 106.050003,
-   "prev_date": "2026-12-17",
+   "prev": 106.290001,
+   "prev_date": "2026-12-18",
    "source": "Yahoo Finance DX-Y.NYB",
    "tier": 2,
    "unit": "px",
-   "value": 106.290001
+   "value": 106.441002
   },
   "yf_EURUSD=X": {
-   "change": -0.006171,
-   "change_5d_pct": -1.08,
-   "change_pct": -0.58,
+   "change": -0.004917,
+   "change_5d_pct": -0.96,
+   "change_pct": -0.46,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "EUR/USD",
    "prev": 1.073065,
    "prev_date": "2026-12-18",
    "source": "Yahoo Finance EURUSD=X",
    "tier": 2,
    "unit": "px",
-   "value": 1.066894
+   "value": 1.068148
   },
   "yf_GBPUSD=X": {
-   "change": -0.002026,
-   "change_5d_pct": -1.12,
-   "change_pct": -0.16,
+   "change": -0.002385,
+   "change_5d_pct": -1.15,
+   "change_pct": -0.19,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "GBP/USD",
    "prev": 1.27923,
    "prev_date": "2026-12-18",
    "source": "Yahoo Finance GBPUSD=X",
    "tier": 2,
    "unit": "px",
-   "value": 1.277205
+   "value": 1.276846
   },
   "yf_GC=F": {
    "change": -56.700195,
@@ -776,9 +776,9 @@
    "value": 5.45
   },
   "yf_INR=X": {
-   "change": 0.0149,
-   "change_5d_pct": -0.08,
-   "change_pct": 0.02,
+   "change": -9.9e-05,
+   "change_5d_pct": -0.09,
+   "change_pct": -0.0,
    "change_unit": "px",
    "date": "2026-12-20",
    "label": "USD/INR",
@@ -787,7 +787,7 @@
    "source": "Yahoo Finance INR=X",
    "tier": 2,
    "unit": "px",
-   "value": 92.309998
+   "value": 92.294998
   },
   "yf_IVE": {
    "change": 3.23999,
@@ -832,18 +832,18 @@
    "value": 266.809998
   },
   "yf_JPY=X": {
-   "change": -0.647995,
-   "change_5d_pct": -0.04,
-   "change_pct": -0.4,
+   "change": 0.203995,
+   "change_5d_pct": 0.18,
+   "change_pct": 0.13,
    "change_unit": "px",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "label": "USD/JPY",
-   "prev": 162.143997,
-   "prev_date": "2026-12-17",
+   "prev": 161.496002,
+   "prev_date": "2026-12-18",
    "source": "Yahoo Finance JPY=X",
    "tier": 2,
    "unit": "px",
-   "value": 161.496002
+   "value": 161.699997
   },
   "yf_KRE": {
    "change": -0.140003,
@@ -860,9 +860,9 @@
    "value": 61.189999
   },
   "yf_KRW=X": {
-   "change": 8.199951,
-   "change_5d_pct": 1.79,
-   "change_pct": 0.61,
+   "change": 5.559937,
+   "change_5d_pct": 1.59,
+   "change_pct": 0.42,
    "change_unit": "px",
    "date": "2026-12-20",
    "label": "USD/KRW",
@@ -871,7 +871,7 @@
    "source": "Yahoo Finance KRW=X",
    "tier": 2,
    "unit": "px",
-   "value": 1347.0
+   "value": 1344.359985
   },
   "yf_QQQ": {
    "change": 10.51001,
@@ -902,9 +902,9 @@
    "value": 215.039993
   },
   "yf_SGD=X": {
-   "change": 0.0016,
-   "change_5d_pct": 0.45,
-   "change_pct": 0.12,
+   "change": -0.00021,
+   "change_5d_pct": 0.31,
+   "change_pct": -0.02,
    "change_unit": "px",
    "date": "2026-12-20",
    "label": "USD/SGD",
@@ -913,7 +913,7 @@
    "source": "Yahoo Finance SGD=X",
    "tier": 2,
    "unit": "px",
-   "value": 1.3024
+   "value": 1.30059
   },
   "yf_SI=F": {
    "change": -0.182999,
@@ -958,18 +958,18 @@
    "value": 727.390015
   },
   "yf_TWD=X": {
-   "change": -0.027901,
-   "change_5d_pct": 0.08,
-   "change_pct": -0.08,
+   "change": 0.004101,
+   "change_5d_pct": 0.18,
+   "change_pct": 0.01,
    "change_unit": "px",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "label": "USD/TWD",
    "prev": 33.0989,
    "prev_date": "2026-12-18",
    "source": "Yahoo Finance TWD=X",
    "tier": 2,
    "unit": "px",
-   "value": 33.070999
+   "value": 33.103001
   },
   "yf_XLB": {
    "change": 0.489998,
