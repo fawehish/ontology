@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T22:07:07Z",
+ "generated_utc": "2026-12-25T22:48:07Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
  "positioning": [
   {
@@ -891,9 +891,9 @@
    "value": 0.652571
   },
   "yf_BTC-USD": {
-   "change": 908.664062,
-   "change_5d_pct": 7.95,
-   "change_pct": 1.85,
+   "change": 614.074219,
+   "change_5d_pct": 7.32,
+   "change_pct": 1.25,
    "change_unit": "px",
    "date": "2026-12-25",
    "label": "Bitcoin",
@@ -902,7 +902,7 @@
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 50096.160156
+   "value": 49801.570312
   },
   "yf_BZ=F": {
    "change": 0.150002,

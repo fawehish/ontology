@@ -1,4 +1,4 @@
-# Market data feed · generated 2026-12-25T22:07:07Z
+# Market data feed · generated 2026-12-25T22:48:07Z
 
 Sources OK: 83/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
@@ -61,7 +61,7 @@ Sources OK: 83/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_7Yr | Treasury par yield 7 Yr | 4.93 | 2026-12-24 | +0.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3583.724121 | 2026-12-24 | +5.097168 px (+0.14%) | 2 | Yahoo Finance 000001.SS |
 | yf_AUDUSD=X | AUD/USD | 0.652571 | 2026-12-25 | +0.002258 px (+0.35%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 50096.160156 | 2026-12-25 | +908.664062 px (+1.85%) | 2 | Yahoo Finance BTC-USD |
+| yf_BTC-USD | Bitcoin | 49801.570312 | 2026-12-25 | +614.074219 px (+1.25%) | 2 | Yahoo Finance BTC-USD |
 | yf_BZ=F | Brent futures | 90.800003 | 2026-12-24 | +0.150002 px (+0.17%) | 2 | Yahoo Finance BZ=F |
 | yf_CL=F | WTI futures | 80.93 | 2026-12-24 | -0.360001 px (-0.44%) | 2 | Yahoo Finance CL=F |
 | yf_CNH=X | USD/CNH | 6.68405 | 2026-12-25 |  | 2 | Yahoo Finance CNH=X |
