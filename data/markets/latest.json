@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T22:48:07Z",
+ "generated_utc": "2026-12-26T22:02:44Z",
  "note": "Tier 1 = official/primary; tier 2 = exchange data via Yahoo. Check each item's date.",
  "positioning": [
   {
@@ -863,25 +863,25 @@
    "value": 4.93
   },
   "yf_000001.SS": {
-   "change": 5.097168,
-   "change_5d_pct": -0.89,
-   "change_pct": 0.14,
+   "change": -25.987061,
+   "change_5d_pct": -1.71,
+   "change_pct": -0.73,
    "change_unit": "px",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "label": "Shanghai Composite",
-   "prev": 3578.626953,
-   "prev_date": "2026-12-23",
+   "prev": 3583.724121,
+   "prev_date": "2026-12-24",
    "source": "Yahoo Finance 000001.SS",
    "tier": 2,
    "unit": "px",
-   "value": 3583.724121
+   "value": 3557.737061
   },
   "yf_AUDUSD=X": {
    "change": 0.002258,
    "change_5d_pct": 1.24,
    "change_pct": 0.35,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "AUD/USD",
    "prev": 0.650313,
    "prev_date": "2026-12-24",
@@ -891,18 +891,18 @@
    "value": 0.652571
   },
   "yf_BTC-USD": {
-   "change": 614.074219,
-   "change_5d_pct": 7.32,
-   "change_pct": 1.25,
+   "change": -526.019531,
+   "change_5d_pct": 9.66,
+   "change_pct": -1.06,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "Bitcoin",
-   "prev": 49187.496094,
-   "prev_date": "2026-12-24",
+   "prev": 49856.128906,
+   "prev_date": "2026-12-25",
    "source": "Yahoo Finance BTC-USD",
    "tier": 2,
    "unit": "px",
-   "value": 49801.570312
+   "value": 49330.109375
   },
   "yf_BZ=F": {
    "change": 0.150002,
@@ -957,25 +957,25 @@
    "value": 106.059998
   },
   "yf_EURUSD=X": {
-   "change": 0.002971,
-   "change_5d_pct": -0.25,
-   "change_pct": 0.28,
+   "change": -0.002833,
+   "change_5d_pct": 0.03,
+   "change_pct": -0.26,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "label": "EUR/USD",
-   "prev": 1.067464,
-   "prev_date": "2026-12-24",
+   "prev": 1.070297,
+   "prev_date": "2026-12-23",
    "source": "Yahoo Finance EURUSD=X",
    "tier": 2,
    "unit": "px",
-   "value": 1.070435
+   "value": 1.067464
   },
   "yf_GBPUSD=X": {
    "change": 0.004617,
    "change_5d_pct": 0.03,
    "change_pct": 0.36,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "GBP/USD",
    "prev": 1.275022,
    "prev_date": "2026-12-24",
@@ -1017,7 +1017,7 @@
    "change_5d_pct": 0.69,
    "change_pct": 0.09,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "USD/INR",
    "prev": 92.848999,
    "prev_date": "2026-12-24",
@@ -1069,18 +1069,18 @@
    "value": 268.070007
   },
   "yf_JPY=X": {
-   "change": -0.009003,
-   "change_5d_pct": 0.19,
-   "change_pct": -0.01,
+   "change": 0.200012,
+   "change_5d_pct": -0.21,
+   "change_pct": 0.12,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "label": "USD/JPY",
-   "prev": 161.809006,
-   "prev_date": "2026-12-24",
+   "prev": 161.608994,
+   "prev_date": "2026-12-23",
    "source": "Yahoo Finance JPY=X",
    "tier": 2,
    "unit": "px",
-   "value": 161.800003
+   "value": 161.809006
   },
   "yf_KRE": {
    "change": 0.530003,
@@ -1101,7 +1101,7 @@
    "change_5d_pct": -0.45,
    "change_pct": -0.26,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "USD/KRW",
    "prev": 1336.25,
    "prev_date": "2026-12-24",
@@ -1143,7 +1143,7 @@
    "change_5d_pct": -0.16,
    "change_pct": -0.19,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "USD/SGD",
    "prev": 1.30111,
    "prev_date": "2026-12-24",
@@ -1199,7 +1199,7 @@
    "change_5d_pct": -0.35,
    "change_pct": -0.21,
    "change_unit": "px",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "label": "USD/TWD",
    "prev": 33.053699,
    "prev_date": "2026-12-24",
@@ -1489,18 +1489,18 @@
    "value": 5246.430176
   },
   "yf_^N225": {
-   "change": 418.761719,
-   "change_5d_pct": 1.42,
-   "change_pct": 0.7,
+   "change": -370.351562,
+   "change_5d_pct": -0.39,
+   "change_pct": -0.61,
    "change_unit": "px",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "label": "Nikkei 225",
-   "prev": 60196.628906,
-   "prev_date": "2026-12-23",
+   "prev": 60615.390625,
+   "prev_date": "2026-12-24",
    "source": "Yahoo Finance ^N225",
    "tier": 2,
    "unit": "px",
-   "value": 60615.390625
+   "value": 60245.039062
   },
   "yf_^RUT": {
    "change": 12.619873,
