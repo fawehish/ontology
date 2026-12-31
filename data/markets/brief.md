@@ -1,4 +1,4 @@
-# Market data feed · generated 2026-12-31T22:09:41Z
+# Market data feed · generated 2026-12-31T22:47:31Z
 
 Sources OK: 83/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
@@ -61,29 +61,29 @@ Sources OK: 83/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | ust_7Yr | Treasury par yield 7 Yr | 5.12 | 2026-12-31 | +17.0 bp | 1 | US Treasury |
 | yf_000001.SS | Shanghai Composite | 3583.569092 | 2026-12-30 | +21.067139 px (+0.59%) | 2 | Yahoo Finance 000001.SS |
 | yf_AUDUSD=X | AUD/USD | 0.647794 | 2026-12-31 | -0.001736 px (-0.27%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 49502.671875 | 2026-12-31 | -435.53125 px (-0.87%) | 2 | Yahoo Finance BTC-USD |
-| yf_BZ=F | Brent futures | 90.160004 | 2026-12-31 | +3.130005 px (+3.6%) | 2 | Yahoo Finance BZ=F |
-| yf_CL=F | WTI futures | 80.629997 | 2026-12-31 | +4.269997 px (+5.59%) | 2 | Yahoo Finance CL=F |
+| yf_BTC-USD | Bitcoin | 49606.910156 | 2026-12-31 | -331.292969 px (-0.66%) | 2 | Yahoo Finance BTC-USD |
+| yf_BZ=F | Brent futures | 90.260002 | 2026-12-31 | +3.230003 px (+3.71%) | 2 | Yahoo Finance BZ=F |
+| yf_CL=F | WTI futures | 80.639999 | 2026-12-31 | +4.279999 px (+5.61%) | 2 | Yahoo Finance CL=F |
 | yf_CNH=X | USD/CNH | 6.66681 | 2026-12-31 |  | 2 | Yahoo Finance CNH=X |
-| yf_DX-Y.NYB | DXY | 107.473 | 2026-12-31 | +0.473 px (+0.44%) | 2 | Yahoo Finance DX-Y.NYB |
+| yf_DX-Y.NYB | DXY | 107.448997 | 2026-12-31 | +0.448997 px (+0.42%) | 2 | Yahoo Finance DX-Y.NYB |
 | yf_EURUSD=X | EUR/USD | 1.053963 | 2026-12-31 | -0.008962 px (-0.84%) | 2 | Yahoo Finance EURUSD=X |
-| yf_GBPUSD=X | GBP/USD | 1.267475 | 2026-12-31 | -0.005761 px (-0.45%) | 2 | Yahoo Finance GBPUSD=X |
-| yf_GC=F | Gold futures | 3584.800049 | 2026-12-31 | +51.199951 px (+1.45%) | 2 | Yahoo Finance GC=F |
-| yf_HG=F | Copper futures | 6.0215 | 2026-12-31 | +0.589 px (+10.84%) | 2 | Yahoo Finance HG=F |
+| yf_GBPUSD=X | GBP/USD | 1.267716 | 2026-12-31 | -0.00552 px (-0.43%) | 2 | Yahoo Finance GBPUSD=X |
+| yf_GC=F | Gold futures | 3588.899902 | 2026-12-31 | +55.299805 px (+1.56%) | 2 | Yahoo Finance GC=F |
+| yf_HG=F | Copper futures | 6.026 | 2026-12-31 | +0.5935 px (+10.92%) | 2 | Yahoo Finance HG=F |
 | yf_INR=X | USD/INR | 93.580002 | 2026-12-31 | +0.0075 px (+0.01%) | 2 | Yahoo Finance INR=X |
 | yf_IVE | S&P 500 Value (IVE) | 233.559998 | 2026-12-31 | -1.619995 px (-0.69%) | 2 | Yahoo Finance IVE |
 | yf_IVW | S&P 500 Growth (IVW) | 126.260002 | 2026-12-31 | -1.339996 px (-1.05%) | 2 | Yahoo Finance IVW |
 | yf_IWM | IWM (small caps) | 259.940002 | 2026-12-31 | -2.51001 px (-0.96%) | 2 | Yahoo Finance IWM |
 | yf_JPY=X | USD/JPY | 162.75 | 2026-12-31 | +0.014008 px (+0.01%) | 2 | Yahoo Finance JPY=X |
 | yf_KRE | KRE (regional banks) | 59.860001 | 2026-12-31 | -0.239998 px (-0.4%) | 2 | Yahoo Finance KRE |
-| yf_KRW=X | USD/KRW | 1330.319946 | 2026-12-31 | -0.230103 px (-0.02%) | 2 | Yahoo Finance KRW=X |
+| yf_KRW=X | USD/KRW | 1330.300049 | 2026-12-31 | -0.25 px (-0.02%) | 2 | Yahoo Finance KRW=X |
 | yf_QQQ | QQQ | 662.52002 | 2026-12-31 | -7.109985 px (-1.06%) | 2 | Yahoo Finance QQQ |
 | yf_RSP | RSP (equal-weight S&P) | 213.320007 | 2026-12-31 | -2.059998 px (-0.96%) | 2 | Yahoo Finance RSP |
 | yf_SGD=X | USD/SGD | 1.3041 | 2026-12-31 | +0.00319 px (+0.25%) | 2 | Yahoo Finance SGD=X |
-| yf_SI=F | Silver futures | 42.474998 | 2026-12-31 | +2.201 px (+5.47%) | 2 | Yahoo Finance SI=F |
+| yf_SI=F | Silver futures | 42.540001 | 2026-12-31 | +2.266003 px (+5.63%) | 2 | Yahoo Finance SI=F |
 | yf_SMH | SMH (semis) | 431.040009 | 2026-12-31 | -6.100006 px (-1.4%) | 2 | Yahoo Finance SMH |
 | yf_SPY | SPY (cap-weight S&P) | 723.409973 | 2026-12-31 | -6.200012 px (-0.85%) | 2 | Yahoo Finance SPY |
-| yf_TWD=X | USD/TWD | 33.117001 | 2026-12-31 | +0.111 px (+0.34%) | 2 | Yahoo Finance TWD=X |
+| yf_TWD=X | USD/TWD | 33.113998 | 2026-12-31 | +0.107998 px (+0.33%) | 2 | Yahoo Finance TWD=X |
 | yf_XLB | Materials (XLB) | 48.919998 | 2026-12-31 | -0.210003 px (-0.43%) | 2 | Yahoo Finance XLB |
 | yf_XLC | Comm services (XLC) | 113.919998 | 2026-12-31 | -0.580002 px (-0.51%) | 2 | Yahoo Finance XLC |
 | yf_XLE | Energy (XLE) | 62.740002 | 2026-12-31 | +0.070004 px (+0.11%) | 2 | Yahoo Finance XLE |
