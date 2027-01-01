@@ -1,4 +1,4 @@
-# Market data feed · generated 2027-01-01T22:06:10Z
+# Market data feed · generated 2027-01-01T22:45:51Z
 
 Sources OK: 80/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 
@@ -40,7 +40,7 @@ Sources OK: 80/83. Tier 1 = official/primary; tier 2 = exchange data via Yahoo.
 | nyfed_SOFR | SOFR (New York Fed) | 4.2 | 2026-12-30 | -1.0 bp | 1 | New York Fed |
 | yf_000001.SS | Shanghai Composite | 3610.971924 | 2026-12-31 | +27.402832 px (+0.76%) | 2 | Yahoo Finance 000001.SS |
 | yf_AUDUSD=X | AUD/USD | 0.647752 | 2027-01-01 | +0.000612 px (+0.09%) | 2 | Yahoo Finance AUDUSD=X |
-| yf_BTC-USD | Bitcoin | 47713.800781 | 2027-01-01 | -1609.386719 px (-3.26%) | 2 | Yahoo Finance BTC-USD |
+| yf_BTC-USD | Bitcoin | 47450.46875 | 2027-01-01 | -1872.71875 px (-3.8%) | 2 | Yahoo Finance BTC-USD |
 | yf_BZ=F | Brent futures | 90.330002 | 2026-12-31 | +3.300003 px (+3.79%) | 2 | Yahoo Finance BZ=F |
 | yf_CL=F | WTI futures | 80.870003 | 2026-12-31 | +4.510002 px (+5.91%) | 2 | Yahoo Finance CL=F |
 | yf_CNH=X | USD/CNH | 6.66697 | 2027-01-01 |  | 2 | Yahoo Finance CNH=X |
